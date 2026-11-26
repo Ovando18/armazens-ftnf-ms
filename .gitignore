@@ -1,0 +1,5 @@
+scripts/.cache_osrm/
+scripts/.log_processamento.txt
+__pycache__/
+*.pyc
+.DS_Store

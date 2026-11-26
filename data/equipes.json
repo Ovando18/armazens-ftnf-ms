@@ -1,0 +1,132 @@
+{
+  "_comentario": "Etapa 2: preencha atribuicoes {\"P001\": 1, ...} (id do ponto -> id da equipe). Pode ser gerado pelo botão Exportar distribuição na aba Equipes.",
+  "equipes": [
+    {
+      "id": 1,
+      "nome": "Equipe 01",
+      "cor": "#1f77b4",
+      "coordenador": null,
+      "fiscais": []
+    },
+    {
+      "id": 2,
+      "nome": "Equipe 02",
+      "cor": "#ff7f0e",
+      "coordenador": null,
+      "fiscais": []
+    },
+    {
+      "id": 3,
+      "nome": "Equipe 03",
+      "cor": "#2ca02c",
+      "coordenador": null,
+      "fiscais": []
+    },
+    {
+      "id": 4,
+      "nome": "Equipe 04",
+      "cor": "#d62728",
+      "coordenador": null,
+      "fiscais": []
+    },
+    {
+      "id": 5,
+      "nome": "Equipe 05",
+      "cor": "#9467bd",
+      "coordenador": null,
+      "fiscais": []
+    },
+    {
+      "id": 6,
+      "nome": "Equipe 06",
+      "cor": "#8c564b",
+      "coordenador": null,
+      "fiscais": []
+    },
+    {
+      "id": 7,
+      "nome": "Equipe 07",
+      "cor": "#e377c2",
+      "coordenador": null,
+      "fiscais": []
+    },
+    {
+      "id": 8,
+      "nome": "Equipe 08",
+      "cor": "#7f7f7f",
+      "coordenador": null,
+      "fiscais": []
+    },
+    {
+      "id": 9,
+      "nome": "Equipe 09",
+      "cor": "#bcbd22",
+      "coordenador": null,
+      "fiscais": []
+    },
+    {
+      "id": 10,
+      "nome": "Equipe 10",
+      "cor": "#17becf",
+      "coordenador": null,
+      "fiscais": []
+    },
+    {
+      "id": 11,
+      "nome": "Equipe 11",
+      "cor": "#393b79",
+      "coordenador": null,
+      "fiscais": []
+    },
+    {
+      "id": 12,
+      "nome": "Equipe 12",
+      "cor": "#637939",
+      "coordenador": null,
+      "fiscais": []
+    },
+    {
+      "id": 13,
+      "nome": "Equipe 13",
+      "cor": "#8c6d31",
+      "coordenador": null,
+      "fiscais": []
+    },
+    {
+      "id": 14,
+      "nome": "Equipe 14",
+      "cor": "#843c39",
+      "coordenador": null,
+      "fiscais": []
+    },
+    {
+      "id": 15,
+      "nome": "Equipe 15",
+      "cor": "#7b4173",
+      "coordenador": null,
+      "fiscais": []
+    },
+    {
+      "id": 16,
+      "nome": "Equipe 16",
+      "cor": "#3182bd",
+      "coordenador": null,
+      "fiscais": []
+    },
+    {
+      "id": 17,
+      "nome": "Equipe 17",
+      "cor": "#e6550d",
+      "coordenador": null,
+      "fiscais": []
+    },
+    {
+      "id": 18,
+      "nome": "Equipe 18",
+      "cor": "#31a354",
+      "coordenador": null,
+      "fiscais": []
+    }
+  ],
+  "atribuicoes": {}
+}

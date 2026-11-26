@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Armazéns Sul MS — Força Tarefa</title>
+  <meta name="description" content="Mapa interativo e roteirização rodoviária dos armazéns da região sul de Mato Grosso do Sul — Força Tarefa Nacional de Fiscalização.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b3d5c'/%3E%3Cpath d='M7 25V13l9-6 9 6v12h-5v-8h-8v8z' fill='%23f2b705'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Painel de controle">
+      <header class="brand">
+        <div class="brand__logo" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M5 26V12l11-7 11 7v14h-6v-9H11v9z"/></svg>
+        </div>
+        <div>
+          <p class="brand__kicker">Força Tarefa Nacional de Fiscalização</p>
+          <h1 class="brand__title">Armazéns · Região Sul de MS</h1>
+        </div>
+        <button class="icon-btn sidebar__close" id="btnFecharSidebar" aria-label="Fechar painel">✕</button>
+      </header>
+
+      <section class="kpis" aria-label="Resumo">
+        <div class="kpi"><span class="kpi__v" id="kpiPontos">–</span><span class="kpi__l">Pontos únicos</span></div>
+        <div class="kpi"><span class="kpi__v" id="kpiCdas">–</span><span class="kpi__l">CDAs</span></div>
+        <div class="kpi"><span class="kpi__v" id="kpiMunis">–</span><span class="kpi__l">Municípios</span></div>
+        <div class="kpi"><span class="kpi__v" id="kpiCap">–</span><span class="kpi__l">Cap. estática (t)</span></div>
+      </section>
+
+      <nav class="tabs" role="tablist">
+        <button class="tab is-active" role="tab" data-tab="filtros" aria-selected="true">Filtros</button>
+        <button class="tab" role="tab" data-tab="rotas" aria-selected="false">Rotas</button>
+        <button class="tab" role="tab" data-tab="equipes" aria-selected="false">Equipes</button>
+      </nav>
+
+      <div class="panes">
+        <!-- ============ FILTROS ============ -->
+        <section class="pane is-active" data-pane="filtros">
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3a7 7 0 015.6 11.2l4.6 4.6-1.4 1.4-4.6-4.6A7 7 0 1110 3zm0 2a5 5 0 100 10 5 5 0 000-10z"/></svg>
+            <input type="search" id="busca" placeholder="Buscar armazém, CDA ou endereço…" autocomplete="off">
+          </label>
+          <div class="results" id="resultadosBusca" hidden></div>
+
+          <div class="group">
+            <div class="group__head">
+              <h2>Municípios</h2>
+              <div class="group__actions">
+                <button class="link" data-muni-all="1">Todos</button>
+                <button class="link" data-muni-all="0">Nenhum</button>
+              </div>
+            </div>
+            <p class="hint">Marque para exibir os pontos. O ícone <span class="route-ico" aria-hidden="true"></span> liga a rota do município.</p>
+            <ul class="muni-list" id="listaMunicipios"></ul>
+          </div>
+
+          <div class="group">
+            <h2>Tipo de armazém</h2>
+            <div class="chips" id="fTipo"></div>
+          </div>
+          <div class="group">
+            <h2>Espécie</h2>
+            <div class="chips" id="fEspecie"></div>
+          </div>
+          <div class="group">
+            <h2>Entidade</h2>
+            <div class="chips" id="fEntidade"></div>
+          </div>
+          <div class="group">
+            <h2>Colorir marcadores por</h2>
+            <div class="seg" id="modoCor">
+              <button data-modo="municipio" class="is-active">Município</button>
+              <button data-modo="situacao">Situação</button>
+              <button data-modo="equipe">Equipe</button>
+            </div>
+            <div class="legend" id="legenda"></div>
+          </div>
+          <button class="btn btn--ghost" id="btnLimpar">Limpar filtros</button>
+        </section>
+
+        <!-- ============ ROTAS ============ -->
+        <section class="pane" data-pane="rotas">
+          <div class="group">
+            <div class="group__head">
+              <h2>Rotas rodoviárias desde Dourados</h2>
+            </div>
+            <div class="toggles">
+              <label class="switch"><input type="checkbox" id="tTodasRotas"><span></span>Todas as rotas por município</label>
+              <label class="switch"><input type="checkbox" id="tSetas" checked><span></span>Setas de direção e numeração</label>
+              <label class="switch"><input type="checkbox" id="tRotaIndividual" checked><span></span>Rota individual ao selecionar armazém</label>
+            </div>
+          </div>
+          <div class="group">
+            <h2>Roteiro sequencial</h2>
+            <select id="selRotaMuni" class="select" aria-label="Município do roteiro"></select>
+            <div id="resumoRota" class="route-summary"></div>
+            <div class="table-wrap">
+              <table class="stops" id="tabelaParadas">
+                <thead><tr><th>#</th><th>Armazém</th><th class="n">Trecho</th><th class="n">Acum.</th></tr></thead>
+                <tbody></tbody>
+              </table>
+            </div>
+            <button class="btn btn--ghost" id="btnCsvRota">Exportar roteiro (CSV)</button>
+          </div>
+          <p class="hint" id="infoFonteRotas"></p>
+        </section>
+
+        <!-- ============ EQUIPES ============ -->
+        <section class="pane" data-pane="equipes">
+          <div class="group">
+            <h2>Divisão em 18 equipes <span class="tag">Etapa 2</span></h2>
+            <p class="hint">Estrutura preparada: cada ponto possui <code>equipe_id</code> e <code>equipe_nome</code>. Gere uma distribuição preliminar ou carregue <code>data/equipes.json</code>.</p>
+            <div class="btn-row">
+              <button class="btn" id="btnEqMunicipio">1 equipe por município</button>
+              <button class="btn" id="btnEqBalancear">Balancear por carga</button>
+              <button class="btn btn--ghost" id="btnEqLimpar">Limpar</button>
+            </div>
+            <button class="btn btn--ghost" id="btnEqExportar">Exportar distribuição (JSON)</button>
+          </div>
+          <div class="group">
+            <h2>Resumo por equipe</h2>
+            <div class="table-wrap">
+              <table class="stops" id="tabelaEquipes">
+                <thead><tr><th>Equipe</th><th class="n">Pontos</th><th class="n">CDAs</th><th class="n">Cap. (t)</th></tr></thead>
+                <tbody><tr><td colspan="4" class="muted">Nenhuma equipe atribuída.</td></tr></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </div>
+      <footer class="sidebar__foot">
+        Base operacional: <strong>Dourados/MS</strong> · Rotas: OSRM / © OpenStreetMap
+      </footer>
+    </aside>
+
+    <main class="map-area">
+      <div id="map" role="application" aria-label="Mapa dos armazéns"></div>
+      <button class="fab" id="btnAbrirSidebar" aria-label="Abrir painel">☰ Filtros</button>
+      <div class="counter" id="contadorMapa"></div>
+      <aside class="detail" id="detalhe" aria-live="polite" hidden></aside>
+      <div class="loading" id="loading"><div class="spinner"></div><span>Carregando dados…</span></div>
+    </main>
+  </div>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="vendor/polylinedecorator/leaflet.polylineDecorator.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
