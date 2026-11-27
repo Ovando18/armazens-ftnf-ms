@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "metadata": {
   "titulo": "Armazéns — Região Sul de MS (Força Tarefa Nacional de Fiscalização)",
-  "gerado_em": "2026-11-27T09:38:13+00:00",
+  "gerado_em": "2026-11-27T10:08:08+00:00",
   "fonte": "Armazéns região sul MS.xlsx",
   "regra_dedup": "1 ponto por Endereço normalizado (strip().upper())",
   "total_pontos": 327,
@@ -10,9 +10,7 @@
   "total_municipios": 18,
   "cap_estatica_total_t": 8112442.0,
   "pontos_com_alerta_coordenadas": 9,
-  "pontos_com_alerta_localizacao": [
-   "P084"
-  ],
+  "pontos_com_alerta_localizacao": [],
   "base": {
    "nome": "Base Operacional — Dourados/MS",
    "lat": -22.2231,
@@ -3746,7 +3744,7 @@
     "equipe_nome": null,
     "dourados_km": 12.86,
     "dourados_min": 13.5,
-    "ordem_municipio": 28,
+    "ordem_municipio": 26,
     "cdas": [
      {
       "cda": "55.F856.0001-4",
@@ -3814,7 +3812,7 @@
     "equipe_nome": null,
     "dourados_km": 24.6,
     "dourados_min": 31.6,
-    "ordem_municipio": 39,
+    "ordem_municipio": 38,
     "cdas": [
      {
       "cda": "55.0000.0210-8",
@@ -3882,7 +3880,7 @@
     "equipe_nome": null,
     "dourados_km": 23.8,
     "dourados_min": 21.4,
-    "ordem_municipio": 31,
+    "ordem_municipio": 28,
     "cdas": [
      {
       "cda": "55.G395.0001-2",
@@ -3950,7 +3948,7 @@
     "equipe_nome": null,
     "dourados_km": 71.64,
     "dourados_min": 69.6,
-    "ordem_municipio": 51,
+    "ordem_municipio": 48,
     "cdas": [
      {
       "cda": "55.A509.0001-2",
@@ -4018,7 +4016,7 @@
     "equipe_nome": null,
     "dourados_km": 8.24,
     "dourados_min": 8.9,
-    "ordem_municipio": 22,
+    "ordem_municipio": 42,
     "cdas": [
      {
       "cda": "55.9568.0001-4",
@@ -4154,7 +4152,7 @@
     "equipe_nome": null,
     "dourados_km": 13.15,
     "dourados_min": 16.1,
-    "ordem_municipio": 27,
+    "ordem_municipio": 35,
     "cdas": [
      {
       "cda": "55.5104.0020-2",
@@ -4222,7 +4220,7 @@
     "equipe_nome": null,
     "dourados_km": 19.57,
     "dourados_min": 19.8,
-    "ordem_municipio": 35,
+    "ordem_municipio": 11,
     "cdas": [
      {
       "cda": "55.0386.0015-0",
@@ -4392,7 +4390,7 @@
     "equipe_nome": null,
     "dourados_km": 20.54,
     "dourados_min": 20.5,
-    "ordem_municipio": 33,
+    "ordem_municipio": 13,
     "cdas": [
      {
       "cda": "55.B849.0001-7",
@@ -4461,7 +4459,7 @@
     "equipe_nome": null,
     "dourados_km": 27.67,
     "dourados_min": 31.3,
-    "ordem_municipio": 12,
+    "ordem_municipio": 18,
     "cdas": [
      {
       "cda": "55.B848.0001-2",
@@ -4545,7 +4543,7 @@
     "equipe_nome": null,
     "dourados_km": 15.21,
     "dourados_min": 15.5,
-    "ordem_municipio": 29,
+    "ordem_municipio": 25,
     "cdas": [
      {
       "cda": "55.0430.0033-6",
@@ -4613,7 +4611,7 @@
     "equipe_nome": null,
     "dourados_km": 60.94,
     "dourados_min": 67.3,
-    "ordem_municipio": 13,
+    "ordem_municipio": 16,
     "cdas": [
      {
       "cda": "55.0430.0042-5",
@@ -4682,7 +4680,7 @@
     "equipe_nome": null,
     "dourados_km": 14.79,
     "dourados_min": 17.0,
-    "ordem_municipio": 42,
+    "ordem_municipio": 41,
     "cdas": [
      {
       "cda": "55.0430.0043-3",
@@ -4782,7 +4780,7 @@
     "equipe_nome": null,
     "dourados_km": 63.73,
     "dourados_min": 62.6,
-    "ordem_municipio": 49,
+    "ordem_municipio": 50,
     "cdas": [
      {
       "cda": "55.5137.0006-1",
@@ -4850,7 +4848,7 @@
     "equipe_nome": null,
     "dourados_km": 15.34,
     "dourados_min": 17.4,
-    "ordem_municipio": 45,
+    "ordem_municipio": 54,
     "cdas": [
      {
       "cda": "55.9379.0002-5",
@@ -4918,7 +4916,7 @@
     "equipe_nome": null,
     "dourados_km": 14.57,
     "dourados_min": 21.7,
-    "ordem_municipio": 36,
+    "ordem_municipio": 30,
     "cdas": [
      {
       "cda": "55.8328.0001-2",
@@ -4986,7 +4984,7 @@
     "equipe_nome": null,
     "dourados_km": 64.32,
     "dourados_min": 64.0,
-    "ordem_municipio": 48,
+    "ordem_municipio": 51,
     "cdas": [
      {
       "cda": "55.F931.0001-7",
@@ -5057,7 +5055,7 @@
     "equipe_nome": null,
     "dourados_km": 11.2,
     "dourados_min": 11.9,
-    "ordem_municipio": 20,
+    "ordem_municipio": 9,
     "cdas": [
      {
       "cda": "55.7797.0001-2",
@@ -5157,7 +5155,7 @@
     "equipe_nome": null,
     "dourados_km": 22.02,
     "dourados_min": 26.9,
-    "ordem_municipio": 37,
+    "ordem_municipio": 36,
     "cdas": [
      {
       "cda": "55.0000.0524-7",
@@ -5225,7 +5223,7 @@
     "equipe_nome": null,
     "dourados_km": 76.98,
     "dourados_min": 75.0,
-    "ordem_municipio": 50,
+    "ordem_municipio": 47,
     "cdas": [
      {
       "cda": "55.E005.0001-8",
@@ -5294,7 +5292,7 @@
     "equipe_nome": null,
     "dourados_km": 13.24,
     "dourados_min": 15.3,
-    "ordem_municipio": 25,
+    "ordem_municipio": 33,
     "cdas": [
      {
       "cda": "55.4775.0001-0",
@@ -5378,7 +5376,7 @@
     "equipe_nome": null,
     "dourados_km": 38.86,
     "dourados_min": 46.1,
-    "ordem_municipio": 55,
+    "ordem_municipio": 45,
     "cdas": [
      {
       "cda": "55.0000.0481-0",
@@ -5446,7 +5444,7 @@
     "equipe_nome": null,
     "dourados_km": 72.97,
     "dourados_min": 81.3,
-    "ordem_municipio": 47,
+    "ordem_municipio": 56,
     "cdas": [
      {
       "cda": "55.C403.0001-6",
@@ -5514,7 +5512,7 @@
     "equipe_nome": null,
     "dourados_km": 71.0,
     "dourados_min": 83.0,
-    "ordem_municipio": 14,
+    "ordem_municipio": 17,
     "cdas": [
      {
       "cda": "55.G732.0001-8",
@@ -5582,7 +5580,7 @@
     "equipe_nome": null,
     "dourados_km": 12.68,
     "dourados_min": 13.6,
-    "ordem_municipio": 24,
+    "ordem_municipio": 32,
     "cdas": [
      {
       "cda": "55.G501.0001-7",
@@ -5650,7 +5648,7 @@
     "equipe_nome": null,
     "dourados_km": 24.3,
     "dourados_min": 25.0,
-    "ordem_municipio": 19,
+    "ordem_municipio": 21,
     "cdas": [
      {
       "cda": "55.D596.0001-7",
@@ -5805,7 +5803,7 @@
     "equipe_nome": null,
     "dourados_km": 19.02,
     "dourados_min": 23.0,
-    "ordem_municipio": 41,
+    "ordem_municipio": 40,
     "cdas": [
      {
       "cda": "55.F764.0001-6",
@@ -5937,7 +5935,7 @@
     "equipe_nome": null,
     "dourados_km": 17.07,
     "dourados_min": 19.2,
-    "ordem_municipio": 40,
+    "ordem_municipio": 39,
     "cdas": [
      {
       "cda": "55.0000.0314-7",
@@ -6073,7 +6071,7 @@
     "equipe_nome": null,
     "dourados_km": 59.31,
     "dourados_min": 58.1,
-    "ordem_municipio": 53,
+    "ordem_municipio": 52,
     "cdas": [
      {
       "cda": "55.E295.0008-3",
@@ -6141,7 +6139,7 @@
     "equipe_nome": null,
     "dourados_km": 31.83,
     "dourados_min": 33.0,
-    "ordem_municipio": 54,
+    "ordem_municipio": 53,
     "cdas": [
      {
       "cda": "55.9586.0006-3",
@@ -6209,7 +6207,7 @@
     "equipe_nome": null,
     "dourados_km": 25.57,
     "dourados_min": 29.3,
-    "ordem_municipio": 11,
+    "ordem_municipio": 23,
     "cdas": [
      {
       "cda": "55.0000.0205-1",
@@ -6239,8 +6237,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -56.40245,
-     -20.25274
+     -55.31211,
+     -21.91409
     ]
    },
    "properties": {
@@ -6249,10 +6247,10 @@
     "uf": "MS",
     "endereco": "RUA JOÃO ROSA GOES Nº 1271 V.PROGRESSO - 79825-070",
     "endereco_chave": "RUA JOÃO ROSA GOES Nº 1271 V.PROGRESSO - 79825-070",
-    "lat": -20.25274,
-    "lon": -56.40245,
-    "google_maps": "https://www.google.com/maps?q=-20.25274,-56.40245",
-    "waze": "https://waze.com/ul?ll=-20.25274,-56.40245&navigate=yes",
+    "lat": -21.91409,
+    "lon": -55.31211,
+    "google_maps": "https://www.google.com/maps?q=-21.91409,-55.31211",
+    "waze": "https://waze.com/ul?ll=-21.91409,-55.31211&navigate=yes",
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
@@ -6275,9 +6273,9 @@
     "cor_municipio": "#42d4f4",
     "equipe_id": null,
     "equipe_nome": null,
-    "dourados_km": 353.92,
-    "dourados_min": 308.9,
-    "ordem_municipio": 56,
+    "dourados_km": 73.82,
+    "dourados_min": 99.2,
+    "ordem_municipio": 46,
     "cdas": [
      {
       "cda": "55.0000.0361-9",
@@ -6287,8 +6285,8 @@
       "cap_estatica_t": 2960.0,
       "cap_recepcao_th": 30.0,
       "cap_expedicao_th": 30.0,
-      "lat": -20.25274,
-      "lon": -56.40245,
+      "lat": -21.91409,
+      "lon": -55.31211,
       "dist_ponto_km": 0.0,
       "fiscal": null,
       "situacao": "Não fiscalizado",
@@ -6296,8 +6294,8 @@
       "observacoes": null
      }
     ],
-    "alerta_localizacao": true,
-    "dist_centro_municipio_km": 277.9,
+    "alerta_localizacao": false,
+    "dist_centro_municipio_km": 67.8,
     "id": "P084"
    }
   },
@@ -6345,7 +6343,7 @@
     "equipe_nome": null,
     "dourados_km": 25.32,
     "dourados_min": 25.2,
-    "ordem_municipio": 34,
+    "ordem_municipio": 12,
     "cdas": [
      {
       "cda": "55.0446.0010-8",
@@ -6414,7 +6412,7 @@
     "equipe_nome": null,
     "dourados_km": 65.08,
     "dourados_min": 64.5,
-    "ordem_municipio": 52,
+    "ordem_municipio": 49,
     "cdas": [
      {
       "cda": "55.0446.0014-0",
@@ -6498,7 +6496,7 @@
     "equipe_nome": null,
     "dourados_km": 24.06,
     "dourados_min": 25.8,
-    "ordem_municipio": 10,
+    "ordem_municipio": 24,
     "cdas": [
      {
       "cda": "55.0446.0026-4",
@@ -6566,7 +6564,7 @@
     "equipe_nome": null,
     "dourados_km": 30.73,
     "dourados_min": 33.3,
-    "ordem_municipio": 46,
+    "ordem_municipio": 55,
     "cdas": [
      {
       "cda": "55.C596.0001-5",
@@ -6838,7 +6836,7 @@
     "equipe_nome": null,
     "dourados_km": 17.22,
     "dourados_min": 16.9,
-    "ordem_municipio": 30,
+    "ordem_municipio": 27,
     "cdas": [
      {
       "cda": "55.A504.0002-8",
@@ -7009,7 +7007,7 @@
     "equipe_nome": null,
     "dourados_km": 24.57,
     "dourados_min": 30.6,
-    "ordem_municipio": 38,
+    "ordem_municipio": 37,
     "cdas": [
      {
       "cda": "55.0000.0227-2",
@@ -7077,7 +7075,7 @@
     "equipe_nome": null,
     "dourados_km": 13.3,
     "dourados_min": 14.6,
-    "ordem_municipio": 26,
+    "ordem_municipio": 34,
     "cdas": [
      {
       "cda": "55.C888.0001-9",
@@ -7145,7 +7143,7 @@
     "equipe_nome": null,
     "dourados_km": 12.09,
     "dourados_min": 12.9,
-    "ordem_municipio": 23,
+    "ordem_municipio": 31,
     "cdas": [
      {
       "cda": "55.9566.0001-5",
@@ -7300,7 +7298,7 @@
     "equipe_nome": null,
     "dourados_km": 23.46,
     "dourados_min": 20.7,
-    "ordem_municipio": 32,
+    "ordem_municipio": 29,
     "cdas": [
      {
       "cda": "55.8147.0001-0",
@@ -7384,7 +7382,7 @@
     "equipe_nome": null,
     "dourados_km": 18.01,
     "dourados_min": 19.4,
-    "ordem_municipio": 9,
+    "ordem_municipio": 22,
     "cdas": [
      {
       "cda": "55.C172.0001-9",
@@ -7452,7 +7450,7 @@
     "equipe_nome": null,
     "dourados_km": 11.71,
     "dourados_min": 12.6,
-    "ordem_municipio": 21,
+    "ordem_municipio": 10,
     "cdas": [
      {
       "cda": "55.3268.0012-0",
@@ -7652,7 +7650,7 @@
     "equipe_nome": null,
     "dourados_km": 24.46,
     "dourados_min": 26.6,
-    "ordem_municipio": 16,
+    "ordem_municipio": 14,
     "cdas": [
      {
       "cda": "55.0000.0312-0",
@@ -7720,7 +7718,7 @@
     "equipe_nome": null,
     "dourados_km": 21.03,
     "dourados_min": 21.8,
-    "ordem_municipio": 18,
+    "ordem_municipio": 20,
     "cdas": [
      {
       "cda": "55.D327.0001-0",
@@ -7788,7 +7786,7 @@
     "equipe_nome": null,
     "dourados_km": 21.17,
     "dourados_min": 23.3,
-    "ordem_municipio": 17,
+    "ordem_municipio": 19,
     "cdas": [
      {
       "cda": "55.0000.0208-6",
