@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "metadata": {
   "titulo": "Armazéns — Região Sul de MS (Força Tarefa Nacional de Fiscalização)",
-  "gerado_em": "2026-11-27T09:20:41+00:00",
+  "gerado_em": "2026-11-27T09:38:13+00:00",
   "fonte": "Armazéns região sul MS.xlsx",
   "regra_dedup": "1 ponto por Endereço normalizado (strip().upper())",
   "total_pontos": 327,
@@ -11,7 +11,6 @@
   "cap_estatica_total_t": 8112442.0,
   "pontos_com_alerta_coordenadas": 9,
   "pontos_com_alerta_localizacao": [
-   "P004",
    "P084"
   ],
   "base": {
@@ -213,7 +212,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 11.0,
+    "dist_centro_municipio_km": 12.4,
     "id": "P001"
    }
   },
@@ -281,7 +280,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 42.9,
+    "dist_centro_municipio_km": 48.7,
     "id": "P002"
    }
   },
@@ -349,7 +348,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 23.3,
+    "dist_centro_municipio_km": 24.9,
     "id": "P003"
    }
   },
@@ -359,8 +358,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -55.66171,
-     -22.58506
+     -53.77945,
+     -22.165077
     ]
    },
    "properties": {
@@ -369,10 +368,10 @@
     "uf": "MS",
     "endereco": "AVENIDA RACHID. NEDER. S/Nº VILA INDÚSTRIAL. SAÍDA PARA IVINHEMA - 79840-000",
     "endereco_chave": "AVENIDA RACHID. NEDER. S/Nº VILA INDÚSTRIAL. SAÍDA PARA IVINHEMA - 79840-000",
-    "lat": -22.58506,
-    "lon": -55.66171,
-    "google_maps": "https://www.google.com/maps?q=-22.58506,-55.66171",
-    "waze": "https://waze.com/ul?ll=-22.58506,-55.66171&navigate=yes",
+    "lat": -22.165077,
+    "lon": -53.77945,
+    "google_maps": "https://www.google.com/maps?q=-22.165077,-53.77945",
+    "waze": "https://waze.com/ul?ll=-22.165077,-53.77945&navigate=yes",
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
@@ -395,9 +394,9 @@
     "cor_municipio": "#e6194b",
     "equipe_id": null,
     "equipe_nome": null,
-    "dourados_km": 112.44,
-    "dourados_min": 84.2,
-    "ordem_municipio": 7,
+    "dourados_km": 152.51,
+    "dourados_min": 116.9,
+    "ordem_municipio": 5,
     "cdas": [
      {
       "cda": "55.9589.0006-7",
@@ -407,8 +406,8 @@
       "cap_estatica_t": 3890.0,
       "cap_recepcao_th": 30.0,
       "cap_expedicao_th": 30.0,
-      "lat": -22.58506,
-      "lon": -55.66171,
+      "lat": -22.165077,
+      "lon": -53.77945,
       "dist_ponto_km": 0.0,
       "fiscal": null,
       "situacao": "Não fiscalizado",
@@ -416,8 +415,8 @@
       "observacoes": null
      }
     ],
-    "alerta_localizacao": true,
-    "dist_centro_municipio_km": 193.5,
+    "alerta_localizacao": false,
+    "dist_centro_municipio_km": 3.2,
     "id": "P004"
    }
   },
@@ -485,7 +484,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 18.8,
+    "dist_centro_municipio_km": 13.1,
     "id": "P005"
    }
   },
@@ -533,7 +532,7 @@
     "equipe_nome": null,
     "dourados_km": 152.33,
     "dourados_min": 116.6,
-    "ordem_municipio": 5,
+    "ordem_municipio": 6,
     "cdas": [
      {
       "cda": "55.F598.0001-0",
@@ -553,7 +552,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 7.2,
+    "dist_centro_municipio_km": 3.3,
     "id": "P006"
    }
   },
@@ -601,7 +600,7 @@
     "equipe_nome": null,
     "dourados_km": 152.61,
     "dourados_min": 116.8,
-    "ordem_municipio": 6,
+    "ordem_municipio": 7,
     "cdas": [
      {
       "cda": "55.G747.0001-4",
@@ -621,7 +620,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 6.5,
+    "dist_centro_municipio_km": 3.1,
     "id": "P007"
    }
   },
@@ -3679,7 +3678,7 @@
     "equipe_nome": null,
     "dourados_km": 5.25,
     "dourados_min": 7.3,
-    "ordem_municipio": 3,
+    "ordem_municipio": 2,
     "cdas": [
      {
       "cda": "55.G741.0001-7",
@@ -3699,7 +3698,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 8.4,
+    "dist_centro_municipio_km": 8.5,
     "id": "P049"
    }
   },
@@ -3747,7 +3746,7 @@
     "equipe_nome": null,
     "dourados_km": 12.86,
     "dourados_min": 13.5,
-    "ordem_municipio": 29,
+    "ordem_municipio": 28,
     "cdas": [
      {
       "cda": "55.F856.0001-4",
@@ -3767,7 +3766,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 4.0,
+    "dist_centro_municipio_km": 3.9,
     "id": "P050"
    }
   },
@@ -3835,7 +3834,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 19.7,
+    "dist_centro_municipio_km": 19.8,
     "id": "P051"
    }
   },
@@ -3883,7 +3882,7 @@
     "equipe_nome": null,
     "dourados_km": 23.8,
     "dourados_min": 21.4,
-    "ordem_municipio": 32,
+    "ordem_municipio": 31,
     "cdas": [
      {
       "cda": "55.G395.0001-2",
@@ -4019,7 +4018,7 @@
     "equipe_nome": null,
     "dourados_km": 8.24,
     "dourados_min": 8.9,
-    "ordem_municipio": 23,
+    "ordem_municipio": 22,
     "cdas": [
      {
       "cda": "55.9568.0001-4",
@@ -4039,7 +4038,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 11.6,
+    "dist_centro_municipio_km": 11.7,
     "id": "P054"
    }
   },
@@ -4155,7 +4154,7 @@
     "equipe_nome": null,
     "dourados_km": 13.15,
     "dourados_min": 16.1,
-    "ordem_municipio": 28,
+    "ordem_municipio": 27,
     "cdas": [
      {
       "cda": "55.5104.0020-2",
@@ -4175,7 +4174,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 10.9,
+    "dist_centro_municipio_km": 11.0,
     "id": "P056"
    }
   },
@@ -4243,7 +4242,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 8.8,
+    "dist_centro_municipio_km": 8.7,
     "id": "P057"
    }
   },
@@ -4293,7 +4292,7 @@
     "equipe_nome": null,
     "dourados_km": 10.75,
     "dourados_min": 11.3,
-    "ordem_municipio": 9,
+    "ordem_municipio": 8,
     "cdas": [
      {
       "cda": "55.0239.0002-1",
@@ -4355,8 +4354,8 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     -54.806415,
-     -22.221816
+     -54.64912,
+     -22.212294
     ]
    },
    "properties": {
@@ -4365,10 +4364,10 @@
     "uf": "MS",
     "endereco": "AV. DOM BOSCO S/Nº INDÁPOLIS - 79868000",
     "endereco_chave": "AV. DOM BOSCO S/Nº INDÁPOLIS - 79868000",
-    "lat": -22.221816,
-    "lon": -54.806415,
-    "google_maps": "https://www.google.com/maps?q=-22.221816,-54.806415",
-    "waze": "https://waze.com/ul?ll=-22.221816,-54.806415&navigate=yes",
+    "lat": -22.212294,
+    "lon": -54.64912,
+    "google_maps": "https://www.google.com/maps?q=-22.212294,-54.64912",
+    "waze": "https://waze.com/ul?ll=-22.212294,-54.64912&navigate=yes",
     "email": "incopora@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
@@ -4391,9 +4390,9 @@
     "cor_municipio": "#42d4f4",
     "equipe_id": null,
     "equipe_nome": null,
-    "dourados_km": 0.97,
-    "dourados_min": 2.0,
-    "ordem_municipio": 1,
+    "dourados_km": 20.54,
+    "dourados_min": 20.5,
+    "ordem_municipio": 33,
     "cdas": [
      {
       "cda": "55.B849.0001-7",
@@ -4403,8 +4402,8 @@
       "cap_estatica_t": 9190.0,
       "cap_recepcao_th": 120.0,
       "cap_expedicao_th": 120.0,
-      "lat": -22.221816,
-      "lon": -54.806415,
+      "lat": -22.212294,
+      "lon": -54.64912,
       "dist_ponto_km": 0.0,
       "fiscal": null,
       "situacao": "Não fiscalizado",
@@ -4413,7 +4412,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 7.0,
+    "dist_centro_municipio_km": 9.2,
     "id": "P059"
    }
   },
@@ -4462,7 +4461,7 @@
     "equipe_nome": null,
     "dourados_km": 27.67,
     "dourados_min": 31.3,
-    "ordem_municipio": 13,
+    "ordem_municipio": 12,
     "cdas": [
      {
       "cda": "55.B848.0001-2",
@@ -4498,7 +4497,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 18.1,
+    "dist_centro_municipio_km": 18.0,
     "id": "P060"
    }
   },
@@ -4546,7 +4545,7 @@
     "equipe_nome": null,
     "dourados_km": 15.21,
     "dourados_min": 15.5,
-    "ordem_municipio": 30,
+    "ordem_municipio": 29,
     "cdas": [
      {
       "cda": "55.0430.0033-6",
@@ -4566,7 +4565,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 3.5,
+    "dist_centro_municipio_km": 3.4,
     "id": "P061"
    }
   },
@@ -4614,7 +4613,7 @@
     "equipe_nome": null,
     "dourados_km": 60.94,
     "dourados_min": 67.3,
-    "ordem_municipio": 14,
+    "ordem_municipio": 13,
     "cdas": [
      {
       "cda": "55.0430.0042-5",
@@ -4634,7 +4633,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 41.0,
+    "dist_centro_municipio_km": 40.9,
     "id": "P062"
    }
   },
@@ -4735,7 +4734,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 15.8,
+    "dist_centro_municipio_km": 15.9,
     "id": "P063"
    }
   },
@@ -4871,7 +4870,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 20.6,
+    "dist_centro_municipio_km": 20.7,
     "id": "P065"
    }
   },
@@ -5058,7 +5057,7 @@
     "equipe_nome": null,
     "dourados_km": 11.2,
     "dourados_min": 11.9,
-    "ordem_municipio": 21,
+    "ordem_municipio": 20,
     "cdas": [
      {
       "cda": "55.7797.0001-2",
@@ -5110,7 +5109,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 2.3,
+    "dist_centro_municipio_km": 2.2,
     "id": "P068"
    }
   },
@@ -5178,7 +5177,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 17.8,
+    "dist_centro_municipio_km": 17.9,
     "id": "P069"
    }
   },
@@ -5246,7 +5245,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 76.2,
+    "dist_centro_municipio_km": 76.3,
     "id": "P070"
    }
   },
@@ -5295,7 +5294,7 @@
     "equipe_nome": null,
     "dourados_km": 13.24,
     "dourados_min": 15.3,
-    "ordem_municipio": 26,
+    "ordem_municipio": 25,
     "cdas": [
      {
       "cda": "55.4775.0001-0",
@@ -5331,7 +5330,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 11.1,
+    "dist_centro_municipio_km": 11.2,
     "id": "P071"
    }
   },
@@ -5467,7 +5466,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 54.3,
+    "dist_centro_municipio_km": 54.4,
     "id": "P073"
    }
   },
@@ -5515,7 +5514,7 @@
     "equipe_nome": null,
     "dourados_km": 71.0,
     "dourados_min": 83.0,
-    "ordem_municipio": 15,
+    "ordem_municipio": 14,
     "cdas": [
      {
       "cda": "55.G732.0001-8",
@@ -5535,7 +5534,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 49.0,
+    "dist_centro_municipio_km": 48.8,
     "id": "P074"
    }
   },
@@ -5583,7 +5582,7 @@
     "equipe_nome": null,
     "dourados_km": 12.68,
     "dourados_min": 13.6,
-    "ordem_municipio": 25,
+    "ordem_municipio": 24,
     "cdas": [
      {
       "cda": "55.G501.0001-7",
@@ -5603,7 +5602,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 10.6,
+    "dist_centro_municipio_km": 10.8,
     "id": "P075"
    }
   },
@@ -5651,7 +5650,7 @@
     "equipe_nome": null,
     "dourados_km": 24.3,
     "dourados_min": 25.0,
-    "ordem_municipio": 20,
+    "ordem_municipio": 19,
     "cdas": [
      {
       "cda": "55.D596.0001-7",
@@ -5671,7 +5670,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 12.6,
+    "dist_centro_municipio_km": 12.5,
     "id": "P076"
    }
   },
@@ -5721,7 +5720,7 @@
     "equipe_nome": null,
     "dourados_km": 8.26,
     "dourados_min": 9.1,
-    "ordem_municipio": 7,
+    "ordem_municipio": 6,
     "cdas": [
      {
       "cda": "55.D596.0002-5",
@@ -5757,7 +5756,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 1.1,
+    "dist_centro_municipio_km": 1.2,
     "id": "P077"
    }
   },
@@ -5890,7 +5889,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 18.3,
+    "dist_centro_municipio_km": 18.5,
     "id": "P078"
    }
   },
@@ -5958,7 +5957,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 13.5,
+    "dist_centro_municipio_km": 13.7,
     "id": "P079"
    }
   },
@@ -6026,7 +6025,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 15.7,
+    "dist_centro_municipio_km": 15.8,
     "id": "P080"
    }
   },
@@ -6094,7 +6093,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 59.9,
+    "dist_centro_municipio_km": 60.0,
     "id": "P081"
    }
   },
@@ -6162,7 +6161,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 34.7,
+    "dist_centro_municipio_km": 34.8,
     "id": "P082"
    }
   },
@@ -6210,7 +6209,7 @@
     "equipe_nome": null,
     "dourados_km": 25.57,
     "dourados_min": 29.3,
-    "ordem_municipio": 12,
+    "ordem_municipio": 11,
     "cdas": [
      {
       "cda": "55.0000.0205-1",
@@ -6230,7 +6229,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 13.2,
+    "dist_centro_municipio_km": 13.0,
     "id": "P083"
    }
   },
@@ -6298,7 +6297,7 @@
      }
     ],
     "alerta_localizacao": true,
-    "dist_centro_municipio_km": 278.0,
+    "dist_centro_municipio_km": 277.9,
     "id": "P084"
    }
   },
@@ -6451,7 +6450,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 64.3,
+    "dist_centro_municipio_km": 64.4,
     "id": "P086"
    }
   },
@@ -6499,7 +6498,7 @@
     "equipe_nome": null,
     "dourados_km": 24.06,
     "dourados_min": 25.8,
-    "ordem_municipio": 11,
+    "ordem_municipio": 10,
     "cdas": [
      {
       "cda": "55.0446.0026-4",
@@ -6519,7 +6518,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 11.7,
+    "dist_centro_municipio_km": 11.5,
     "id": "P087"
    }
   },
@@ -6587,7 +6586,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 27.4,
+    "dist_centro_municipio_km": 27.5,
     "id": "P088"
    }
   },
@@ -6635,7 +6634,7 @@
     "equipe_nome": null,
     "dourados_km": 5.14,
     "dourados_min": 7.0,
-    "ordem_municipio": 2,
+    "ordem_municipio": 1,
     "cdas": [
      {
       "cda": "55.9569.0001-9",
@@ -6655,7 +6654,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 8.3,
+    "dist_centro_municipio_km": 8.4,
     "id": "P089"
    }
   },
@@ -6703,7 +6702,7 @@
     "equipe_nome": null,
     "dourados_km": 60.53,
     "dourados_min": 76.2,
-    "ordem_municipio": 16,
+    "ordem_municipio": 15,
     "cdas": [
      {
       "cda": "55.0000.0313-9",
@@ -6723,7 +6722,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 36.5,
+    "dist_centro_municipio_km": 36.4,
     "id": "P090"
    }
   },
@@ -6771,7 +6770,7 @@
     "equipe_nome": null,
     "dourados_km": 7.71,
     "dourados_min": 9.2,
-    "ordem_municipio": 4,
+    "ordem_municipio": 3,
     "cdas": [
      {
       "cda": "55.A504.0001-0",
@@ -6791,7 +6790,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 6.0,
+    "dist_centro_municipio_km": 6.1,
     "id": "P091"
    }
   },
@@ -6839,7 +6838,7 @@
     "equipe_nome": null,
     "dourados_km": 17.22,
     "dourados_min": 16.9,
-    "ordem_municipio": 31,
+    "ordem_municipio": 30,
     "cdas": [
      {
       "cda": "55.A504.0002-8",
@@ -6859,7 +6858,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 6.9,
+    "dist_centro_municipio_km": 6.8,
     "id": "P092"
    }
   },
@@ -6910,7 +6909,7 @@
     "equipe_nome": null,
     "dourados_km": 8.85,
     "dourados_min": 10.1,
-    "ordem_municipio": 6,
+    "ordem_municipio": 5,
     "cdas": [
      {
       "cda": "55.C943.0001-4",
@@ -6962,7 +6961,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 1.1,
+    "dist_centro_municipio_km": 1.2,
     "id": "P093"
    }
   },
@@ -7030,7 +7029,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 20.2,
+    "dist_centro_municipio_km": 20.4,
     "id": "P094"
    }
   },
@@ -7078,7 +7077,7 @@
     "equipe_nome": null,
     "dourados_km": 13.3,
     "dourados_min": 14.6,
-    "ordem_municipio": 27,
+    "ordem_municipio": 26,
     "cdas": [
      {
       "cda": "55.C888.0001-9",
@@ -7098,7 +7097,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 11.2,
+    "dist_centro_municipio_km": 11.4,
     "id": "P095"
    }
   },
@@ -7146,7 +7145,7 @@
     "equipe_nome": null,
     "dourados_km": 12.09,
     "dourados_min": 12.9,
-    "ordem_municipio": 24,
+    "ordem_municipio": 23,
     "cdas": [
      {
       "cda": "55.9566.0001-5",
@@ -7166,7 +7165,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 10.4,
+    "dist_centro_municipio_km": 10.6,
     "id": "P096"
    }
   },
@@ -7215,7 +7214,7 @@
     "equipe_nome": null,
     "dourados_km": 10.82,
     "dourados_min": 12.9,
-    "ordem_municipio": 8,
+    "ordem_municipio": 7,
     "cdas": [
      {
       "cda": "55.8684.0003-0",
@@ -7301,7 +7300,7 @@
     "equipe_nome": null,
     "dourados_km": 23.46,
     "dourados_min": 20.7,
-    "ordem_municipio": 33,
+    "ordem_municipio": 32,
     "cdas": [
      {
       "cda": "55.8147.0001-0",
@@ -7385,7 +7384,7 @@
     "equipe_nome": null,
     "dourados_km": 18.01,
     "dourados_min": 19.4,
-    "ordem_municipio": 10,
+    "ordem_municipio": 9,
     "cdas": [
      {
       "cda": "55.C172.0001-9",
@@ -7405,7 +7404,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 7.1,
+    "dist_centro_municipio_km": 7.0,
     "id": "P099"
    }
   },
@@ -7453,7 +7452,7 @@
     "equipe_nome": null,
     "dourados_km": 11.71,
     "dourados_min": 12.6,
-    "ordem_municipio": 22,
+    "ordem_municipio": 21,
     "cdas": [
      {
       "cda": "55.3268.0012-0",
@@ -7473,7 +7472,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 2.0,
+    "dist_centro_municipio_km": 1.9,
     "id": "P100"
    }
   },
@@ -7521,7 +7520,7 @@
     "equipe_nome": null,
     "dourados_km": 9.82,
     "dourados_min": 10.8,
-    "ordem_municipio": 5,
+    "ordem_municipio": 4,
     "cdas": [
      {
       "cda": "55.G378.0001-9",
@@ -7605,7 +7604,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 1.8,
+    "dist_centro_municipio_km": 2.0,
     "id": "P101"
    }
   },
@@ -7653,7 +7652,7 @@
     "equipe_nome": null,
     "dourados_km": 24.46,
     "dourados_min": 26.6,
-    "ordem_municipio": 17,
+    "ordem_municipio": 16,
     "cdas": [
      {
       "cda": "55.0000.0312-0",
@@ -7673,7 +7672,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 12.5,
+    "dist_centro_municipio_km": 12.4,
     "id": "P102"
    }
   },
@@ -7721,7 +7720,7 @@
     "equipe_nome": null,
     "dourados_km": 21.03,
     "dourados_min": 21.8,
-    "ordem_municipio": 19,
+    "ordem_municipio": 18,
     "cdas": [
      {
       "cda": "55.D327.0001-0",
@@ -7741,7 +7740,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 12.0,
+    "dist_centro_municipio_km": 11.9,
     "id": "P103"
    }
   },
@@ -7789,7 +7788,7 @@
     "equipe_nome": null,
     "dourados_km": 21.17,
     "dourados_min": 23.3,
-    "ordem_municipio": 18,
+    "ordem_municipio": 17,
     "cdas": [
      {
       "cda": "55.0000.0208-6",
@@ -7809,7 +7808,7 @@
      }
     ],
     "alerta_localizacao": false,
-    "dist_centro_municipio_km": 11.4,
+    "dist_centro_municipio_km": 11.3,
     "id": "P104"
    }
   },
