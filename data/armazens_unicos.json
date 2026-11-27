@@ -2,7 +2,7 @@
  "type": "FeatureCollection",
  "metadata": {
   "titulo": "Armazéns — Região Sul de MS (Força Tarefa Nacional de Fiscalização)",
-  "gerado_em": "2026-11-27T10:08:08+00:00",
+  "gerado_em": "2026-11-27T10:49:26+00:00",
   "fonte": "Armazéns região sul MS.xlsx",
   "regra_dedup": "1 ponto por Endereço normalizado (strip().upper())",
   "total_pontos": 327,
@@ -169,6 +169,7 @@
     "email": "lramos@adecoagro.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": "07.903.169/0001-09",
     "tipos": [
      "Convencional"
     ],
@@ -195,6 +196,7 @@
      {
       "cda": "55.D682.0001-8",
       "armazem": "ADECOAGRO VALE DO IVINHEMA S/A",
+      "cnpj_cpf": "07.903.169/0001-09",
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 20930.0,
@@ -237,6 +239,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": "35.184.804/0001-72",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -263,6 +266,7 @@
      {
       "cda": "55.G748.0001-9",
       "armazem": "AKITO TOMONAGA & FILHOS AGROPECUARIA LTDA.",
+      "cnpj_cpf": "35.184.804/0001-72",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 7760.0,
@@ -305,6 +309,7 @@
     "email": "fegarcia@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.559.148-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -331,6 +336,7 @@
      {
       "cda": "55.0000.0185-3",
       "armazem": "FERNANDO PEREIRA GARCIA",
+      "cnpj_cpf": "***.559.148-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3670.0,
@@ -373,6 +379,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": "02.997.738/0004-43",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -399,6 +406,7 @@
      {
       "cda": "55.9589.0006-7",
       "armazem": "GENEALL - ARMAZENS GERAIS LTDA",
+      "cnpj_cpf": "02.997.738/0004-43",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3890.0,
@@ -441,6 +449,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.092.938-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -467,6 +476,7 @@
      {
       "cda": "55.0000.0292-2",
       "armazem": "MOZART GARCIA NASCIMENTO",
+      "cnpj_cpf": "***.092.938-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 4030.0,
@@ -509,6 +519,7 @@
     "email": "adm@contabilintegra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": "18.893.694/0004-41",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -535,6 +546,7 @@
      {
       "cda": "55.F598.0001-0",
       "armazem": "RESULT ARMAZÉNS GERAIS LTDA",
+      "cnpj_cpf": "18.893.694/0004-41",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3700.0,
@@ -577,6 +589,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.692.671-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -603,6 +616,7 @@
      {
       "cda": "55.G747.0001-4",
       "armazem": "ROBSON CARLOS MARAN/ARMAZÉM R&R MARAN",
+      "cnpj_cpf": "***.692.671-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 5490.0,
@@ -645,6 +659,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": "04.881.644/0001-97",
     "tipos": [
      "Bateria De Silos",
      "Convencional",
@@ -674,6 +689,7 @@
      {
       "cda": "55.9601.0003-0",
       "armazem": "AGRO SÃO LUIZ LTDA",
+      "cnpj_cpf": "04.881.644/0001-97",
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 769.0,
@@ -690,6 +706,7 @@
      {
       "cda": "55.9601.0019-6",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 7632.0,
@@ -706,6 +723,7 @@
      {
       "cda": "55.9601.0020-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 4937.0,
@@ -748,6 +766,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.563.749-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -774,6 +793,7 @@
      {
       "cda": "55.0000.0401-1",
       "armazem": "ANDRÉ CORAZZA - FAZ.ESPERANÇA",
+      "cnpj_cpf": "***.563.749-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 4120.0,
@@ -816,6 +836,7 @@
     "email": "registrosregulatorios@coamo.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -842,6 +863,7 @@
      {
       "cda": "55.0430.0006-9",
       "armazem": "COAMO AGROINDUSTRIAL COOPERATIVA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 37230.0,
@@ -884,6 +906,7 @@
     "email": "registrosregulatorios@coamo.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -911,6 +934,7 @@
      {
       "cda": "55.0430.0030-1",
       "armazem": "COAMO AGROINDUSTRIAL COOPERATIVA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 61680.0,
@@ -927,6 +951,7 @@
      {
       "cda": "55.0430.0012-3",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 37574.0,
@@ -969,6 +994,7 @@
     "email": "registrosregulatorios@coamo.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -996,6 +1022,7 @@
      {
       "cda": "55.0430.0013-1",
       "armazem": "COAMO AGROINDUSTRIAL COOPERATIVA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 17653.0,
@@ -1012,6 +1039,7 @@
      {
       "cda": "55.0430.0027-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 32580.0,
@@ -1054,6 +1082,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.854.519-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -1080,6 +1109,7 @@
      {
       "cda": "55.0000.0302-3",
       "armazem": "DARCI SEVERINO SOLIGO",
+      "cnpj_cpf": "***.854.519-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3940.0,
@@ -1122,6 +1152,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -1148,6 +1179,7 @@
      {
       "cda": "55.9618.0001-9",
       "armazem": "EMPRESA ARM CAMPO VERDE LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2070.0,
@@ -1190,6 +1222,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -1216,6 +1249,7 @@
      {
       "cda": "55.9630.0001-0",
       "armazem": "EMPRESA ARMAZENADORA DE CEREAIS CONCORDIA LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 4720.0,
@@ -1258,6 +1292,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.322.211-**",
     "tipos": [
      "Silo"
     ],
@@ -1284,6 +1319,7 @@
      {
       "cda": "55.0000.0364-3",
       "armazem": "ETELVIR PAZINATO",
+      "cnpj_cpf": "***.322.211-**",
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2880.0,
@@ -1326,6 +1362,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.045.970-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -1352,6 +1389,7 @@
      {
       "cda": "55.0000.0403-8",
       "armazem": "JOSÉ OSVALDO ELY",
+      "cnpj_cpf": "***.045.970-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3398.0,
@@ -1394,6 +1432,7 @@
     "email": "gileno.batista@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -1420,6 +1459,7 @@
      {
       "cda": "55.0446.0002-7",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 24990.0,
@@ -1462,6 +1502,7 @@
     "email": "gileno.batista@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -1488,6 +1529,7 @@
      {
       "cda": "55.0446.0003-5",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 28610.0,
@@ -1530,6 +1572,7 @@
     "email": "gileno.batista@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -1556,6 +1599,7 @@
      {
       "cda": "55.0446.0008-6",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 45980.0,
@@ -1598,6 +1642,7 @@
     "email": "gileno.batista@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -1624,6 +1669,7 @@
      {
       "cda": "55.0446.0038-8",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 37500.0,
@@ -1666,6 +1712,7 @@
     "email": "kramec@agrogb.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.932.429-**",
     "tipos": [
      "Graneleiro"
     ],
@@ -1692,6 +1739,7 @@
      {
       "cda": "55.0000.0468-2",
       "armazem": "NILSON BRONGNOLI",
+      "cnpj_cpf": "***.932.429-**",
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3130.0,
@@ -1734,6 +1782,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": "04.379.511/0004-60",
     "tipos": [
      "Convencional"
     ],
@@ -1760,6 +1809,7 @@
      {
       "cda": "55.C361.0001-6",
       "armazem": "PREMIUM AGRO CEREAIS LTDA",
+      "cnpj_cpf": "04.379.511/0004-60",
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1750.0,
@@ -1802,6 +1852,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": "59.299.156/0004-00",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -1828,6 +1879,7 @@
      {
       "cda": "55.6988.0001-7",
       "armazem": "PROCOMP-AGROP E EXPORT LTDA",
+      "cnpj_cpf": "59.299.156/0004-00",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 8870.0,
@@ -1870,6 +1922,7 @@
     "email": "ideraldo.afonso@royalagro.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": "01.655.275/0005-50",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -1896,6 +1949,7 @@
      {
       "cda": "55.F286.0003-5",
       "armazem": "ROYAL AGRO CEREAIS LTDA",
+      "cnpj_cpf": "01.655.275/0005-50",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 23800.0,
@@ -1938,6 +1992,7 @@
     "email": "filial22@sperafico.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": "75.215.756/0003-19",
     "tipos": [
      "Graneleiro"
     ],
@@ -1964,6 +2019,7 @@
      {
       "cda": "55.3268.0005-8",
       "armazem": "SPERAFICO AGROINDUSTRIAL LTDA",
+      "cnpj_cpf": "75.215.756/0003-19",
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 8400.0,
@@ -2006,6 +2062,7 @@
     "email": "filial30@sperafico.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": "75.215.756/0003-19",
     "tipos": [
      "Graneleiro"
     ],
@@ -2032,6 +2089,7 @@
      {
       "cda": "55.3268.0016-3",
       "armazem": "SPERAFICO AGROINDUSTRIAL LTDA",
+      "cnpj_cpf": "75.215.756/0003-19",
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 18330.0,
@@ -2074,6 +2132,7 @@
     "email": "gilmar_souza@admword.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro",
      "Silo"
@@ -2101,6 +2160,7 @@
      {
       "cda": "55.9481.0013-0",
       "armazem": "ADM DO BRASIL LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 58110.0,
@@ -2117,6 +2177,7 @@
      {
       "cda": "55.9481.0014-9",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 4840.0,
@@ -2159,6 +2220,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": "08.927.855/0001-74",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -2185,6 +2247,7 @@
      {
       "cda": "55.C598.0001-4",
       "armazem": "AGRO5000 COMERCIO DE PORDUTOS AGRICOLAS LTDA",
+      "cnpj_cpf": "08.927.855/0001-74",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2517.0,
@@ -2227,6 +2290,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -2253,6 +2317,7 @@
      {
       "cda": "55.9626.0001-3",
       "armazem": "ARMAZENADORA GRÃOS DE OURO LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 37240.0,
@@ -2295,6 +2360,7 @@
     "email": "novauniaoarmazenadora@gmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -2321,6 +2387,7 @@
      {
       "cda": "55.G396.0001-7",
       "armazem": "ARMAZENADORA NOVA UNIAO LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 13570.0,
@@ -2363,6 +2430,7 @@
     "email": "contabilidade@bagarmazens.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -2389,6 +2457,7 @@
      {
       "cda": "55.G394.0001-8",
       "armazem": "BAG ARMAZÉNS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 20020.0,
@@ -2431,6 +2500,7 @@
     "email": "simcaarapo@cvale.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Silo"
     ],
@@ -2457,6 +2527,7 @@
      {
       "cda": "55.0386.0006-1",
       "armazem": "C.VALE - COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 21730.0,
@@ -2499,6 +2570,7 @@
     "email": "campanário@fazendacampanário.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -2525,6 +2597,7 @@
      {
       "cda": "55.A456.0003-0",
       "armazem": "CAMPANÁRIO ARMAZÉNS GERAIS LTDA.",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 7020.0,
@@ -2567,6 +2640,7 @@
     "email": "fazendacampoalto@yahoo.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -2594,6 +2668,7 @@
      {
       "cda": "55.C386.0010-5",
       "armazem": "CAMPO ALTO ARMAZÉNS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 33120.0,
@@ -2610,6 +2685,7 @@
      {
       "cda": "55.C386.0011-3",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 13790.0,
@@ -2652,6 +2728,7 @@
     "email": "regiane_pereira_fernandes@cargill.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -2678,6 +2755,7 @@
      {
       "cda": "55.0239.0019-6",
       "armazem": "CARGILL AGRICOLA S A",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 45560.0,
@@ -2720,6 +2798,7 @@
     "email": "coamo@coamo.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -2746,6 +2825,7 @@
      {
       "cda": "55.0430.0005-0",
       "armazem": "COAMO AGROINDUSTRIAL COOPERATIVA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 95210.0,
@@ -2788,6 +2868,7 @@
     "email": "gdkgraos@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -2814,6 +2895,7 @@
      {
       "cda": "55.D652.0001-7",
       "armazem": "GDK ARMAZENS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 10420.0,
@@ -2856,6 +2938,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -2883,6 +2966,7 @@
      {
       "cda": "55.D627.0001-9",
       "armazem": "JBS AVES LTDA.",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 15840.0,
@@ -2899,6 +2983,7 @@
      {
       "cda": "55.D627.0002-7",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 13950.0,
@@ -2941,6 +3026,7 @@
     "email": "patricioagricola@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.799.009-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -2967,6 +3053,7 @@
      {
       "cda": "55.0000.0523-9",
       "armazem": "JOAQUIM PEREIRA PATRICIO JUNIOR",
+      "cnpj_cpf": "***.799.009-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 16080.0,
@@ -3009,6 +3096,7 @@
     "email": "thalles.silva@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -3036,6 +3124,7 @@
      {
       "cda": "55.0446.0046-9",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 72590.0,
@@ -3052,6 +3141,7 @@
      {
       "cda": "55.0446.0047-7",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 44820.0,
@@ -3068,6 +3158,7 @@
      {
       "cda": "55.0446.0053-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 69280.0,
@@ -3110,6 +3201,7 @@
     "email": "caarapo@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -3136,6 +3228,7 @@
      {
       "cda": "55.0446.0052-3",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 22100.0,
@@ -3178,6 +3271,7 @@
     "email": null,
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional",
@@ -3207,6 +3301,7 @@
      {
       "cda": "55.1215.0008-7",
       "armazem": "COPASUL COOPERATIVA AGRICOLA SUL MATOGROSSENSE",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1755.0,
@@ -3223,6 +3318,7 @@
      {
       "cda": "55.1215.0018-4",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 11540.0,
@@ -3239,6 +3335,7 @@
      {
       "cda": "55.1215.0023-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 29070.0,
@@ -3281,6 +3378,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Silo"
@@ -3308,6 +3406,7 @@
      {
       "cda": "55.A836.0001-8",
       "armazem": "DOIS DE OURO ARMAZENS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1552.0,
@@ -3324,6 +3423,7 @@
      {
       "cda": "55.A836.0002-6",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1632.0,
@@ -3366,6 +3466,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -3392,6 +3493,7 @@
      {
       "cda": "55.9616.0001-0",
       "armazem": "EMPRESA ARMAZENADORA CRUZALTINA - EMANTINA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 8770.0,
@@ -3434,6 +3536,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -3460,6 +3563,7 @@
      {
       "cda": "55.9593.0001-2",
       "armazem": "KATUABA ARMAZÉNS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 5950.0,
@@ -3502,6 +3606,7 @@
     "email": "operacional.douradina@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -3529,6 +3634,7 @@
      {
       "cda": "55.0446.0041-8",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 15490.0,
@@ -3545,6 +3651,7 @@
      {
       "cda": "55.0446.0042-6",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 29040.0,
@@ -3587,6 +3694,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.224.071-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -3613,6 +3721,7 @@
      {
       "cda": "55.0000.0206-0",
       "armazem": "TUKASA TOMONAGA",
+      "cnpj_cpf": "***.224.071-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1490.0,
@@ -3655,6 +3764,7 @@
     "email": "administrativo@donanaalimentos.ind.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -3681,6 +3791,7 @@
      {
       "cda": "55.G741.0001-7",
       "armazem": "AGINDUS INDUSTRIA E COMERCIO DE PRODUTOS ALIMENTICIOS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2230.0,
@@ -3723,6 +3834,7 @@
     "email": "facilitis.dourados@amazonagrolog.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -3749,6 +3861,7 @@
      {
       "cda": "55.F856.0001-4",
       "armazem": "AMAZON TRANSPORTES LTDA",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 18580.0,
@@ -3791,6 +3904,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -3817,6 +3931,7 @@
      {
       "cda": "55.0000.0210-8",
       "armazem": "AVELINO ANTONIO DONATI",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3633.0,
@@ -3859,6 +3974,7 @@
     "email": "contabilidade@bagarmazens.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -3885,6 +4001,7 @@
      {
       "cda": "55.G395.0001-2",
       "armazem": "BARREIRAO ARMAZENS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 30120.0,
@@ -3927,6 +4044,7 @@
     "email": "becaitahum@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -3953,6 +4071,7 @@
      {
       "cda": "55.A509.0001-2",
       "armazem": "BECA ARMAZÉNS GERAIS LTDA.",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 27950.0,
@@ -3995,6 +4114,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -4021,6 +4141,7 @@
      {
       "cda": "55.9568.0001-4",
       "armazem": "BONANZA ARMAZENS GERAIS LTDA.",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 12600.0,
@@ -4063,6 +4184,7 @@
     "email": "alexandro.estael@brf.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -4089,6 +4211,7 @@
      {
       "cda": "55.B304.0002-4",
       "armazem": "BRF S.A.",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 51900.0,
@@ -4131,6 +4254,7 @@
     "email": "aguimar.camargo@bunge.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -4157,6 +4281,7 @@
      {
       "cda": "55.5104.0020-2",
       "armazem": "BUNGE ALIMENTOS S/A",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 86190.0,
@@ -4199,6 +4324,7 @@
     "email": "balancaindapolis@cvale.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Silo"
     ],
@@ -4225,6 +4351,7 @@
      {
       "cda": "55.0386.0015-0",
       "armazem": "C.VALE - COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2590.0,
@@ -4267,6 +4394,7 @@
     "email": "regiane_pereira_fernandes@cargill.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional",
      "Graneleiro"
@@ -4295,6 +4423,7 @@
      {
       "cda": "55.0239.0002-1",
       "armazem": "CARGILL AGRICOLA S A",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 24570.0,
@@ -4311,6 +4440,7 @@
      {
       "cda": "55.0239.0003-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 6440.0,
@@ -4327,6 +4457,7 @@
      {
       "cda": "55.0239.0025-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 187.0,
@@ -4369,6 +4500,7 @@
     "email": "incopora@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -4395,6 +4527,7 @@
      {
       "cda": "55.B849.0001-7",
       "armazem": "CASSEMIRO E BIFARONE LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 9190.0,
@@ -4437,6 +4570,7 @@
     "email": "marcos.lima@ceagro.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -4464,6 +4598,7 @@
      {
       "cda": "55.B848.0001-2",
       "armazem": "CEAGRO EXPORTADOR E IMPORTADORA LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 10982.0,
@@ -4480,6 +4615,7 @@
      {
       "cda": "55.B848.0002-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 23070.0,
@@ -4522,6 +4658,7 @@
     "email": "registrosregulatorios@coamo.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -4548,6 +4685,7 @@
      {
       "cda": "55.0430.0033-6",
       "armazem": "COAMO AGROINDUSTRIAL COOPERATIVA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 64660.0,
@@ -4590,6 +4728,7 @@
     "email": "registrosregulatorios@coamo.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -4616,6 +4755,7 @@
      {
       "cda": "55.0430.0042-5",
       "armazem": "COAMO AGROINDUSTRIAL COOPERATIVA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 22500.0,
@@ -4658,6 +4798,7 @@
     "email": "registrosregulatorios@coamo.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -4685,6 +4826,7 @@
      {
       "cda": "55.0430.0043-3",
       "armazem": "COAMO AGROINDUSTRIAL COOPERATIVA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 118460.0,
@@ -4701,6 +4843,7 @@
      {
       "cda": "55.0430.0044-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 42710.0,
@@ -4717,6 +4860,7 @@
      {
       "cda": "55.0430.0045-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 12200.0,
@@ -4759,6 +4903,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -4785,6 +4930,7 @@
      {
       "cda": "55.5137.0006-1",
       "armazem": "COASA ARMS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 7240.0,
@@ -4827,6 +4973,7 @@
     "email": "coopasol@coopasol.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -4853,6 +5000,7 @@
      {
       "cda": "55.9379.0002-5",
       "armazem": "COOPASOL-COOP AGROP SUL MATOGROSSENSE LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 63070.0,
@@ -4895,6 +5043,7 @@
     "email": null,
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -4921,6 +5070,7 @@
      {
       "cda": "55.8328.0001-2",
       "armazem": "COOPERATIVA AGRARIA XANXERE",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 11847.0,
@@ -4963,6 +5113,7 @@
     "email": "contabilidadesercon@yahoo.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -4989,6 +5140,7 @@
      {
       "cda": "55.F931.0001-7",
       "armazem": "COOPERATIVA AGROINDUSTRIAL DOS PRODUTORES RURAIS DO RIO DOURADO",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 7990.0,
@@ -5031,6 +5183,7 @@
     "email": "copacent@terra.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional",
@@ -5060,6 +5213,7 @@
      {
       "cda": "55.7797.0001-2",
       "armazem": "COPACENTRO-COOP AGROP DO CENTRO-OESTE LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 16650.0,
@@ -5076,6 +5230,7 @@
      {
       "cda": "55.7797.0002-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 16550.0,
@@ -5092,6 +5247,7 @@
      {
       "cda": "55.7797.0003-9",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 5400.0,
@@ -5134,6 +5290,7 @@
     "email": "ricardo@copercampos.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -5160,6 +5317,7 @@
      {
       "cda": "55.0000.0524-7",
       "armazem": "DOMINGOS SAVIO DE SOUZA E SILVA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2820.0,
@@ -5202,6 +5360,7 @@
     "email": "estanibranco605@gmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -5228,6 +5387,7 @@
      {
       "cda": "55.E005.0001-8",
       "armazem": "EBERHARD & EBERHARD LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 16150.0,
@@ -5270,6 +5430,7 @@
     "email": "emad.dou@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -5297,6 +5458,7 @@
      {
       "cda": "55.4775.0001-0",
       "armazem": "EMP ARMAZENADORA DE DOURADOS S/A",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 46520.0,
@@ -5313,6 +5475,7 @@
      {
       "cda": "55.4775.0002-9",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 41380.0,
@@ -5355,6 +5518,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.607.810-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -5381,6 +5545,7 @@
      {
       "cda": "55.0000.0481-0",
       "armazem": "ERICO GIRARDELO STEFANELO",
+      "cnpj_cpf": "***.607.810-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1450.0,
@@ -5423,6 +5588,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.192.170-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -5449,6 +5615,7 @@
      {
       "cda": "55.C403.0001-6",
       "armazem": "GILBERTO BARCHET ROSSATO",
+      "cnpj_cpf": "***.192.170-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3136.0,
@@ -5491,6 +5658,7 @@
     "email": "gilbertobbernardi@gmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.840.560-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -5517,6 +5685,7 @@
      {
       "cda": "55.G732.0001-8",
       "armazem": "GILBERTO DARCI BERNARDI",
+      "cnpj_cpf": "***.840.560-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 6150.0,
@@ -5559,6 +5728,7 @@
     "email": "enilson.almeida@granelcereais.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -5585,6 +5755,7 @@
      {
       "cda": "55.G501.0001-7",
       "armazem": "GRANEL INDUSTRIA E COMERCIO TRANSPORTES IMPORTACAO E EXPORTACAO DE CEREAIS E RACOES LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 15460.0,
@@ -5627,6 +5798,7 @@
     "email": "iguma@igumacereais.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -5653,6 +5825,7 @@
      {
       "cda": "55.D596.0001-7",
       "armazem": "IGUMA COMÉRCIO DE CEREAIS",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 5950.0,
@@ -5695,6 +5868,7 @@
     "email": "iguma@igumacereais.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional"
@@ -5723,6 +5897,7 @@
      {
       "cda": "55.D596.0002-5",
       "armazem": "IGUMA COMÉRCIO DE CEREAIS",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1800.0,
@@ -5739,6 +5914,7 @@
      {
       "cda": "55.D596.0003-3",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1110.0,
@@ -5781,6 +5957,7 @@
     "email": "andre.teixeira@inpasa.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Chapéu Chines",
      "Graneleiro"
@@ -5808,6 +5985,7 @@
      {
       "cda": "55.F764.0001-6",
       "armazem": "INPASA AGROINDUSTRIAL S/A",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 218780.0,
@@ -5824,6 +6002,7 @@
      {
       "cda": "55.F764.0002-4",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 218780.0,
@@ -5840,6 +6019,7 @@
      {
       "cda": "55.F764.0003-2",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 218780.0,
@@ -5856,6 +6036,7 @@
      {
       "cda": "55.F764.0004-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 218780.0,
@@ -5872,6 +6053,7 @@
      {
       "cda": "55.F764.0005-9",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Chapéu Chines",
       "especie": "Granel Sólido",
       "cap_estatica_t": 161880.0,
@@ -5914,6 +6096,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.158.000-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -5940,6 +6123,7 @@
      {
       "cda": "55.0000.0314-7",
       "armazem": "IRINEU MARTINS DE OLIVEIRA",
+      "cnpj_cpf": "***.158.000-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1100.0,
@@ -5982,6 +6166,7 @@
     "email": "fiscal@fvcereais.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -6008,6 +6193,7 @@
      {
       "cda": "55.E295.0004-0",
       "armazem": "ITAHUM EXPORT COMERCIO DE CEREAIS S.A",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 15980.0,
@@ -6050,6 +6236,7 @@
     "email": "gerenciaddos@grupofvcereais.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -6076,6 +6263,7 @@
      {
       "cda": "55.E295.0008-3",
       "armazem": "ITAHUM EXPORT COMERCIO DE CEREAIS S.A",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 41360.0,
@@ -6118,6 +6306,7 @@
     "email": "jangada@armazensjangada.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -6144,6 +6333,7 @@
      {
       "cda": "55.9586.0006-3",
       "armazem": "JANGADA ARMAZENS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 72750.0,
@@ -6186,6 +6376,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -6212,6 +6403,7 @@
      {
       "cda": "55.0000.0205-1",
       "armazem": "JOSE DA SILVA RAMOS",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1290.0,
@@ -6254,6 +6446,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.954.150-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -6280,6 +6473,7 @@
      {
       "cda": "55.0000.0361-9",
       "armazem": "JOSE VALENTIN VENTURINI",
+      "cnpj_cpf": "***.954.150-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2960.0,
@@ -6322,6 +6516,7 @@
     "email": "gileno.batista@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -6348,6 +6543,7 @@
      {
       "cda": "55.0446.0010-8",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 27108.0,
@@ -6390,6 +6586,7 @@
     "email": "itahum@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro",
      "Silo"
@@ -6417,6 +6614,7 @@
      {
       "cda": "55.0446.0014-0",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 24150.0,
@@ -6433,6 +6631,7 @@
      {
       "cda": "55.0446.0055-8",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 17230.0,
@@ -6475,6 +6674,7 @@
     "email": "gileno.batista@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -6501,6 +6701,7 @@
      {
       "cda": "55.0446.0026-4",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2414.0,
@@ -6543,6 +6744,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.084.071-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -6569,6 +6771,7 @@
      {
       "cda": "55.C596.0001-5",
       "armazem": "LONDRES MACHADO",
+      "cnpj_cpf": "***.084.071-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 5108.0,
@@ -6611,6 +6814,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -6637,6 +6841,7 @@
      {
       "cda": "55.9569.0001-9",
       "armazem": "MADRI ARM GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 2341.0,
@@ -6679,6 +6884,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.616.721-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -6705,6 +6911,7 @@
      {
       "cda": "55.0000.0313-9",
       "armazem": "MASAHARU HIRATA",
+      "cnpj_cpf": "***.616.721-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3577.0,
@@ -6747,6 +6954,7 @@
     "email": "zenildof2@hotmail.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -6773,6 +6981,7 @@
      {
       "cda": "55.A504.0001-0",
       "armazem": "MMSG COM. IMP. E EXPORT. DE CEREAIS LTDA.",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 15110.0,
@@ -6815,6 +7024,7 @@
     "email": "adm.filial@mmsgcereais.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -6841,6 +7051,7 @@
      {
       "cda": "55.A504.0002-8",
       "armazem": "MMSG COM. IMP. E EXPORT. DE CEREAIS LTDA.",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 16700.0,
@@ -6883,6 +7094,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional",
@@ -6912,6 +7124,7 @@
      {
       "cda": "55.C943.0001-4",
       "armazem": "MULTISAFRA COM CEREAIS TRANSPORTES LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3251.0,
@@ -6928,6 +7141,7 @@
      {
       "cda": "55.C943.0002-2",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1260.0,
@@ -6944,6 +7158,7 @@
      {
       "cda": "55.C943.0003-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1335.0,
@@ -6986,6 +7201,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.071.100-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -7012,6 +7228,7 @@
      {
       "cda": "55.0000.0227-2",
       "armazem": "ORLANDO GRESSLER",
+      "cnpj_cpf": "***.071.100-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1230.0,
@@ -7054,6 +7271,7 @@
     "email": "nfe@douramix.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -7080,6 +7298,7 @@
      {
       "cda": "55.C888.0001-9",
       "armazem": "RAÇÕES DOURAMIX LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 15500.0,
@@ -7122,6 +7341,7 @@
     "email": "aruaro@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -7148,6 +7368,7 @@
      {
       "cda": "55.9566.0001-5",
       "armazem": "RUARO ARMAZÉNS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 17810.0,
@@ -7190,6 +7411,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -7217,6 +7439,7 @@
      {
       "cda": "55.8684.0003-0",
       "armazem": "SEARA ALIMENTOS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 46570.0,
@@ -7233,6 +7456,7 @@
      {
       "cda": "55.8684.0004-9",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 162740.0,
@@ -7275,6 +7499,7 @@
     "email": "rikitaro@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional"
@@ -7303,6 +7528,7 @@
      {
       "cda": "55.8147.0001-0",
       "armazem": "SEMENTES BARREIRAO LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1280.0,
@@ -7319,6 +7545,7 @@
      {
       "cda": "55.8147.0002-8",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1682.0,
@@ -7361,6 +7588,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -7387,6 +7615,7 @@
      {
       "cda": "55.C172.0001-9",
       "armazem": "SITIA ARMAZENS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 4950.0,
@@ -7429,6 +7658,7 @@
     "email": "filial27@sperafico.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -7455,6 +7685,7 @@
      {
       "cda": "55.3268.0012-0",
       "armazem": "SPERAFICO AGROINDUSTRIAL LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 6750.0,
@@ -7497,6 +7728,7 @@
     "email": "cristiano.suzigan@supplyinteligencia.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -7523,6 +7755,7 @@
      {
       "cda": "55.G378.0001-9",
       "armazem": "SUPPLY ARMAZENS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 2740.0,
@@ -7539,6 +7772,7 @@
      {
       "cda": "55.G378.0002-7",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 2740.0,
@@ -7555,6 +7789,7 @@
      {
       "cda": "55.G378.0003-5",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 2880.0,
@@ -7571,6 +7806,7 @@
      {
       "cda": "55.G378.0004-3",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 2880.0,
@@ -7587,6 +7823,7 @@
      {
       "cda": "55.G378.0005-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 2880.0,
@@ -7629,6 +7866,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.616.641-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -7655,6 +7893,7 @@
      {
       "cda": "55.0000.0312-0",
       "armazem": "TADAYUKI HIRATA",
+      "cnpj_cpf": "***.616.641-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2120.0,
@@ -7697,6 +7936,7 @@
     "email": "teixeiracereais@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -7723,6 +7963,7 @@
      {
       "cda": "55.D327.0001-0",
       "armazem": "TEIXEIRA COMÉRCIO DE CEREAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 23630.0,
@@ -7765,6 +8006,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.114.541-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -7791,6 +8033,7 @@
      {
       "cda": "55.0000.0208-6",
       "armazem": "YOKINORI NODA",
+      "cnpj_cpf": "***.114.541-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2690.0,
@@ -7833,6 +8076,7 @@
     "email": "admbtx@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Silo"
     ],
@@ -7859,6 +8103,7 @@
      {
       "cda": "55.F450.0001-6",
       "armazem": "BTX AGROPECUÁRIA LTDA",
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 820.0,
@@ -7901,6 +8146,7 @@
     "email": "fatimadosul@cvale.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro",
      "Silo"
@@ -7928,6 +8174,7 @@
      {
       "cda": "55.0386.0005-3",
       "armazem": "C.VALE - COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 19960.0,
@@ -7944,6 +8191,7 @@
      {
       "cda": "55.0386.0013-4",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 5690.0,
@@ -7986,6 +8234,7 @@
     "email": null,
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -8012,6 +8261,7 @@
      {
       "cda": "55.7797.0004-7",
       "armazem": "COPACENTRO-COOP AGROP DO CENTRO-OESTE LTDA",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 4269.0,
@@ -8054,6 +8304,7 @@
     "email": "obfatima@obcereais.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro",
@@ -8082,6 +8333,7 @@
      {
       "cda": "55.F412.0004-5",
       "armazem": "OB COMERCIO DE CEREAIS",
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1250.0,
@@ -8098,6 +8350,7 @@
      {
       "cda": "55.F412.0005-3",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 5850.0,
@@ -8114,6 +8367,7 @@
      {
       "cda": "55.F412.0006-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 7310.0,
@@ -8130,6 +8384,7 @@
      {
       "cda": "55.F412.0007-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 6400.0,
@@ -8172,6 +8427,7 @@
     "email": "sipal.fat@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -8199,6 +8455,7 @@
      {
       "cda": "55.8643.0001-5",
       "armazem": "SIPAL INDUSTRIA E COMERCIO LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 19119.0,
@@ -8215,6 +8472,7 @@
      {
       "cda": "55.8643.0002-3",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2515.0,
@@ -8257,6 +8515,7 @@
     "email": null,
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -8283,6 +8542,7 @@
      {
       "cda": "55.0331.0003-6",
       "armazem": "COPAGRA-COOPERATIVA AGROINDUSTRIAL DO NOROESTE PAR",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1260.0,
@@ -8325,6 +8585,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -8351,6 +8612,7 @@
      {
       "cda": "55.3290.0002-8",
       "armazem": "INDUSTRIA AGRO COMERCIAL CASSAVA S/A",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 2250.0,
@@ -8367,6 +8629,7 @@
      {
       "cda": "55.3290.0003-6",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 2247.0,
@@ -8409,6 +8672,7 @@
     "email": "rcd_5@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -8435,6 +8699,7 @@
      {
       "cda": "55.C364.0001-0",
       "armazem": "AGRO RG ALIMENTOS COMERCIO DE CEREAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3101.0,
@@ -8477,6 +8742,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional"
@@ -8505,6 +8771,7 @@
      {
       "cda": "55.9587.0001-7",
       "armazem": "ALIMENTOS STA CRUZ LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2007.0,
@@ -8521,6 +8788,7 @@
      {
       "cda": "55.9587.0002-5",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 5915.0,
@@ -8537,6 +8805,7 @@
      {
       "cda": "55.9587.0004-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 844.0,
@@ -8579,6 +8848,7 @@
     "email": "contabilidade@bagarmazens.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -8605,6 +8875,7 @@
      {
       "cda": "55.G394.0002-6",
       "armazem": "BAG ARMAZÉNS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 20380.0,
@@ -8647,6 +8918,7 @@
     "email": "balassoarmaz@douranet.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional",
      "Graneleiro"
@@ -8675,6 +8947,7 @@
      {
       "cda": "55.8341.0001-8",
       "armazem": "BALASSO ARMAZENS GERAIS LTDA - ME",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 600.0,
@@ -8691,6 +8964,7 @@
      {
       "cda": "55.8341.0002-6",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 960.0,
@@ -8733,6 +9007,7 @@
     "email": "balassoarmaz@douranet.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -8759,6 +9034,7 @@
      {
       "cda": "55.8341.0003-4",
       "armazem": "BALASSO ARMAZENS GERAIS LTDA - ME",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2890.0,
@@ -8775,6 +9051,7 @@
      {
       "cda": "55.8341.0005-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 12130.0,
@@ -8817,6 +9094,7 @@
     "email": "balassoarmz@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -8843,6 +9121,7 @@
      {
       "cda": "55.8341.0004-2",
       "armazem": "BALASSO ARMAZENS GERAIS LTDA - ME",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3140.0,
@@ -8885,6 +9164,7 @@
     "email": "itapora@cvale.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -8911,6 +9191,7 @@
      {
       "cda": "55.0386.0004-5",
       "armazem": "C.VALE - COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 19810.0,
@@ -8953,6 +9234,7 @@
     "email": "cepil.dou@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -8980,6 +9262,7 @@
      {
       "cda": "55.8126.0001-8",
       "armazem": "CEPIL ARMS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 10430.0,
@@ -8996,6 +9279,7 @@
      {
       "cda": "55.8126.0002-6",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2600.0,
@@ -9012,6 +9296,7 @@
      {
       "cda": "55.8126.0003-4",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1540.0,
@@ -9054,6 +9339,7 @@
     "email": "registrosregulatorios@coamo.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -9080,6 +9366,7 @@
      {
       "cda": "55.0430.0034-4",
       "armazem": "COAMO AGROINDUSTRIAL COOPERATIVA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 60570.0,
@@ -9122,6 +9409,7 @@
     "email": "fabio@pederiaesteiro.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -9148,6 +9436,7 @@
      {
       "cda": "55.F227.0001-1",
       "armazem": "CROPPER ARMAZENS GERAIS LTDA ME",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 6650.0,
@@ -9190,6 +9479,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.272.301-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -9216,6 +9506,7 @@
      {
       "cda": "55.0000.0493-3",
       "armazem": "GUIDO EBERHARD",
+      "cnpj_cpf": "***.272.301-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 5090.0,
@@ -9258,6 +9549,7 @@
     "email": "jangada@jangadanet.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -9285,6 +9577,7 @@
      {
       "cda": "55.9586.0001-2",
       "armazem": "JANGADA ARMAZENS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 17610.0,
@@ -9301,6 +9594,7 @@
      {
       "cda": "55.9586.0003-9",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 9110.0,
@@ -9343,6 +9637,7 @@
     "email": "jangada@jangadanet.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -9369,6 +9664,7 @@
      {
       "cda": "55.9586.0002-0",
       "armazem": "JANGADA ARMAZENS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 46310.0,
@@ -9411,6 +9707,7 @@
     "email": "jangada@jangadanet.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional",
      "Graneleiro"
@@ -9439,6 +9736,7 @@
      {
       "cda": "55.9586.0004-7",
       "armazem": "JANGADA ARMAZENS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1800.0,
@@ -9455,6 +9753,7 @@
      {
       "cda": "55.9586.0005-5",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 24030.0,
@@ -9497,6 +9796,7 @@
     "email": "isabel@cerealistaparati.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional"
@@ -9525,6 +9825,7 @@
      {
       "cda": "55.7791.0001-5",
       "armazem": "PARATI ARNS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2662.0,
@@ -9541,6 +9842,7 @@
      {
       "cda": "55.7791.0002-3",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 2263.0,
@@ -9583,6 +9885,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -9609,6 +9912,7 @@
      {
       "cda": "55.6578.0001-2",
       "armazem": "UNIDA ARMAS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1660.0,
@@ -9651,6 +9955,7 @@
     "email": "jose.decleva@cocamar.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -9677,6 +9982,7 @@
      {
       "cda": "55.0461.0008-0",
       "armazem": "COCAMAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 22540.0,
@@ -9719,6 +10025,7 @@
     "email": "odirlei@copasul.coop.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -9745,6 +10052,7 @@
      {
       "cda": "55.1215.0037-0",
       "armazem": "COPASUL COOPERATIVA AGRICOLA SUL MATOGROSSENSE",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 55580.0,
@@ -9787,6 +10095,7 @@
     "email": "incol-ivi@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -9813,6 +10122,7 @@
      {
       "cda": "55.3686.0002-2",
       "armazem": "IND E COM DE FECULA OLINDA LTDA",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 3650.0,
@@ -9855,6 +10165,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -9881,6 +10192,7 @@
      {
       "cda": "55.9615.0001-5",
       "armazem": "PANTANAL AGROINDUSTRIA LTDA",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1173.0,
@@ -9923,6 +10235,7 @@
     "email": "minervale@aphassys.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -9949,6 +10262,7 @@
      {
       "cda": "55.C387.0001-0",
       "armazem": "ZANUTTO E OLIVEIRA LTDA (MINERVALE)",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 5848.0,
@@ -9991,6 +10305,7 @@
     "email": "bruno@corpalms.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.627.491-**",
     "tipos": [
      "Graneleiro"
     ],
@@ -10017,6 +10332,7 @@
      {
       "cda": "55.0000.0459-3",
       "armazem": "SUSUMU FUZIY",
+      "cnpj_cpf": "***.627.491-**",
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2700.0,
@@ -10059,6 +10375,7 @@
     "email": "bruno@corpalms.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.627.491-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -10085,6 +10402,7 @@
      {
       "cda": "55.0000.0513-1",
       "armazem": "SUSUMU FUZIY",
+      "cnpj_cpf": "***.627.491-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1309.0,
@@ -10127,6 +10445,7 @@
     "email": "silodigenio@gmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.824.308-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -10153,6 +10472,7 @@
      {
       "cda": "55.E576.0001-1",
       "armazem": "JOÃO CARLOS DI GÊNIO",
+      "cnpj_cpf": "***.824.308-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 13520.0,
@@ -10195,6 +10515,7 @@
     "email": "kellenbohm@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.786.721-**",
     "tipos": [
      "Bateria De Silos"
     ],
@@ -10221,6 +10542,7 @@
      {
       "cda": "55.C287.0001-8",
       "armazem": "ADEMIR ADROALDO BOHM",
+      "cnpj_cpf": "***.786.721-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 12917.0,
@@ -10263,6 +10585,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.556.458-**",
     "tipos": [
      "Bateria De Silos",
      "Convencional"
@@ -10291,6 +10614,7 @@
      {
       "cda": "55.0000.0465-8",
       "armazem": "ANDRÉ MASAGÃO RIBEIRO",
+      "cnpj_cpf": "***.556.458-**",
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 4360.0,
@@ -10307,6 +10631,7 @@
      {
       "cda": "55.0000.0466-6",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 618.0,
@@ -10349,6 +10674,7 @@
     "email": "sinutri8@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": "***.731.581-**",
     "tipos": [
      "Silo"
     ],
@@ -10375,6 +10701,7 @@
      {
       "cda": "55.0000.0467-4",
       "armazem": "ANTÔNIO RIBEIRO BRANDÃO",
+      "cnpj_cpf": "***.731.581-**",
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3600.0,
@@ -10417,6 +10744,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -10443,6 +10771,7 @@
      {
       "cda": "55.6848.0001-0",
       "armazem": "ASSOC PROD RUR DE LAGUNA CARAPA",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 2470.0,
@@ -10485,6 +10814,7 @@
     "email": "simamambai@cvale.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -10511,6 +10841,7 @@
      {
       "cda": "55.0386.0012-6",
       "armazem": "C.VALE - COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 6561.0,
@@ -10553,6 +10884,7 @@
     "email": "balanca@fazendacampanario.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -10579,6 +10911,7 @@
      {
       "cda": "55.A456.0002-2",
       "armazem": "CAMPANÁRIO ARMAZÉNS GERAIS LTDA.",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 119780.0,
@@ -10621,6 +10954,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -10647,6 +10981,7 @@
      {
       "cda": "55.D660.0001-1",
       "armazem": "CIARAMA AGROPECUÁRIA LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 13900.0,
@@ -10689,6 +11024,7 @@
     "email": "coamo@coamo.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -10715,6 +11051,7 @@
      {
       "cda": "55.0430.0004-2",
       "armazem": "COAMO AGROINDUSTRIAL COOPERATIVA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 120350.0,
@@ -10757,6 +11094,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -10783,6 +11121,7 @@
      {
       "cda": "55.5602.0001-0",
       "armazem": "COMERCIO DE SEMENTES TAQUÁ LTDA",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 4080.0,
@@ -10825,6 +11164,7 @@
     "email": "fazendasaojeronimo.pva@gmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -10851,6 +11191,7 @@
      {
       "cda": "55.0000.0426-7",
       "armazem": "GERSON SALVADORI",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 5890.0,
@@ -10893,6 +11234,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -10919,6 +11261,7 @@
      {
       "cda": "55.B265.0001-0",
       "armazem": "IVAN ANTONIO FRANZEN ZANIN",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 12512.0,
@@ -10961,6 +11304,7 @@
     "email": "gileno.batista@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -10987,6 +11331,7 @@
      {
       "cda": "55.0446.0028-0",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3280.0,
@@ -11029,6 +11374,7 @@
     "email": "gileno.batista@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -11055,6 +11401,7 @@
      {
       "cda": "55.0446.0039-6",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 52620.0,
@@ -11097,6 +11444,7 @@
     "email": "psg@psgarmazensgerais.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -11123,6 +11471,7 @@
      {
       "cda": "55.G393.0001-3",
       "armazem": "PSG ARMAZENS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 41570.0,
@@ -11165,6 +11514,7 @@
     "email": "joao.ramos@royalagro.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional",
@@ -11194,6 +11544,7 @@
      {
       "cda": "55.F286.0004-3",
       "armazem": "ROYAL AGRO CEREAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 13540.0,
@@ -11210,6 +11561,7 @@
      {
       "cda": "55.F286.0005-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 10010.0,
@@ -11226,6 +11578,7 @@
      {
       "cda": "55.F286.0006-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1980.0,
@@ -11242,6 +11595,7 @@
      {
       "cda": "55.F286.0007-8",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 4370.0,
@@ -11258,6 +11612,7 @@
      {
       "cda": "55.F286.0008-6",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 11900.0,
@@ -11300,6 +11655,7 @@
     "email": "bruno@corpalms.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -11326,6 +11682,7 @@
      {
       "cda": "55.0000.0522-0",
       "armazem": "SUSUMU FUZIY",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1882.0,
@@ -11368,6 +11725,7 @@
     "email": "fazendatomonaga@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -11394,6 +11752,7 @@
      {
       "cda": "55.G392.0001-9",
       "armazem": "TOMONAGA ARMAZENS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 7120.0,
@@ -11436,6 +11795,7 @@
     "email": "diego.zavala@grupojr.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -11462,6 +11822,7 @@
      {
       "cda": "55.G710.0001-1",
       "armazem": "3JAGRO E PARTICIPAÇÕES LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 11690.0,
@@ -11504,6 +11865,7 @@
     "email": "nilton.junior@adm.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -11530,6 +11892,7 @@
      {
       "cda": "55.9481.0001-7",
       "armazem": "ADM DO BRASIL LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 43550.0,
@@ -11572,6 +11935,7 @@
     "email": "contabil.fazendariobranco@gmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Silo"
     ],
@@ -11598,6 +11962,7 @@
      {
       "cda": "55.C373.0001-9",
       "armazem": "AGOSTINHO FRANCISCO LUDWIG",
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 24840.0,
@@ -11640,6 +12005,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -11666,6 +12032,7 @@
      {
       "cda": "55.A930.0006-4",
       "armazem": "AGRÍCOLA PANORAMA COM. E REPRES. LTDA",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 3150.0,
@@ -11708,6 +12075,7 @@
     "email": "agroesteio@agroesteio.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -11735,6 +12103,7 @@
      {
       "cda": "55.D517.0001-2",
       "armazem": "AGRO ESTEIO ARMAZÉNS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 4670.0,
@@ -11751,6 +12120,7 @@
      {
       "cda": "55.D517.0002-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 17280.0,
@@ -11767,6 +12137,7 @@
      {
       "cda": "55.D517.0003-9",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1310.0,
@@ -11809,6 +12180,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -11835,6 +12207,7 @@
      {
       "cda": "55.8085.0001-2",
       "armazem": "AGROPECUARIA BOM RETIRO LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 4410.0,
@@ -11877,6 +12250,7 @@
     "email": "flavio.viecili@icloud.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -11903,6 +12277,7 @@
      {
       "cda": "55.G707.0001-0",
       "armazem": "AGROVIECILI LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 5240.0,
@@ -11945,6 +12320,7 @@
     "email": "ake@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -11971,6 +12347,7 @@
      {
       "cda": "55.C392.0001-1",
       "armazem": "AKE BERNHARD VAN DER VINNE",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2119.0,
@@ -12013,6 +12390,7 @@
     "email": "amrn@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -12039,6 +12417,7 @@
      {
       "cda": "55.C371.0001-0",
       "armazem": "ANTONIO DE MORAIS RIBEIRO NETO",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1520.0,
@@ -12081,6 +12460,7 @@
     "email": "haroldo.godoy@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -12107,6 +12487,7 @@
      {
       "cda": "55.C394.0001-0",
       "armazem": "ANTÔNIO NASORI",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2991.0,
@@ -12149,6 +12530,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional"
@@ -12177,6 +12559,7 @@
      {
       "cda": "55.6850.0001-7",
       "armazem": "ARMAZEM AGROFORTE",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 900.0,
@@ -12193,6 +12576,7 @@
      {
       "cda": "55.6850.0002-5",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 770.0,
@@ -12235,6 +12619,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -12261,6 +12646,7 @@
      {
       "cda": "55.0000.0317-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1440.0,
@@ -12303,6 +12689,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -12329,6 +12716,7 @@
      {
       "cda": "55.0000.0320-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1799.0,
@@ -12371,6 +12759,7 @@
     "email": "dailsonv@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -12397,6 +12786,7 @@
      {
       "cda": "55.0000.0486-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1340.0,
@@ -12439,6 +12829,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -12465,6 +12856,7 @@
      {
       "cda": "55.0000.0514-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 7422.0,
@@ -12507,6 +12899,7 @@
     "email": "laizedprates@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -12533,6 +12926,7 @@
      {
       "cda": "55.0000.0527-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 25700.0,
@@ -12575,6 +12969,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -12601,6 +12996,7 @@
      {
       "cda": "55.5137.0005-3",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 58540.0,
@@ -12643,6 +13039,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -12669,6 +13066,7 @@
      {
       "cda": "55.A852.0001-7",
       "armazem": "ARTHEMIO OLEGÁRIO DE SOUZA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3179.0,
@@ -12711,6 +13109,7 @@
     "email": "rodieldutra@cerealistabasalto.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -12737,6 +13136,7 @@
      {
       "cda": "55.G673.0001-4",
       "armazem": "BASALTO ARMAZÉNS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 16810.0,
@@ -12779,6 +13179,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -12805,6 +13206,7 @@
      {
       "cda": "55.F449.0001-3",
       "armazem": "BBCA BRAZIL INDUSTRIAL E INVESTIMENTOS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 57580.0,
@@ -12821,6 +13223,7 @@
      {
       "cda": "55.F449.0002-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 57580.0,
@@ -12863,6 +13266,7 @@
     "email": "maracaju@cvale.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -12889,6 +13293,7 @@
      {
       "cda": "55.0386.0019-3",
       "armazem": "C.VALE - COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 12780.0,
@@ -12931,6 +13336,7 @@
     "email": "jose_jung@cargill.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -12957,6 +13363,7 @@
      {
       "cda": "55.0239.0005-6",
       "armazem": "CARGILL AGRICOLA S A",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 25970.0,
@@ -12973,6 +13380,7 @@
      {
       "cda": "55.0239.0006-4",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 18027.0,
@@ -13015,6 +13423,7 @@
     "email": "regiane_pereira_fernandes@cargill.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional",
@@ -13045,6 +13454,7 @@
      {
       "cda": "55.0239.0011-0",
       "armazem": "CARGILL AGRICOLA S A",
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1050.0,
@@ -13061,6 +13471,7 @@
      {
       "cda": "55.0239.0012-9",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 9650.0,
@@ -13077,6 +13488,7 @@
      {
       "cda": "55.0239.0016-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 18750.0,
@@ -13093,6 +13505,7 @@
      {
       "cda": "55.0239.0030-7",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 450.0,
@@ -13109,6 +13522,7 @@
      {
       "cda": "55.0239.0031-5",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 436.0,
@@ -13151,6 +13565,7 @@
     "email": "dailsonv@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -13177,6 +13592,7 @@
      {
       "cda": "55.0000.0485-2",
       "armazem": "CELSO LUIZ VILLANI",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 4576.0,
@@ -13219,6 +13635,7 @@
     "email": "fazendabacuri@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -13245,6 +13662,7 @@
      {
       "cda": "55.C374.0001-3",
       "armazem": "CHARLES FABIO PAGNONCELLI",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1928.0,
@@ -13287,6 +13705,7 @@
     "email": "registrosregulatorios@coamo.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -13314,6 +13733,7 @@
      {
       "cda": "55.0430.0025-5",
       "armazem": "COAMO AGROINDUSTRIAL COOPERATIVA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 39156.0,
@@ -13330,6 +13750,7 @@
      {
       "cda": "55.0430.0026-3",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 96660.0,
@@ -13372,6 +13793,7 @@
     "email": "registrosregulatorios@coamo.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -13398,6 +13820,7 @@
      {
       "cda": "55.E246.0001-2",
       "armazem": "COAMO AGROINDUSTRIAL COOPERATIVA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 100520.0,
@@ -13440,6 +13863,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional",
@@ -13469,6 +13893,7 @@
      {
       "cda": "55.5137.0001-0",
       "armazem": "COASA ARMS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 19000.0,
@@ -13485,6 +13910,7 @@
      {
       "cda": "55.5137.0002-9",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 2250.0,
@@ -13501,6 +13927,7 @@
      {
       "cda": "55.5137.0003-7",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 6390.0,
@@ -13543,6 +13970,7 @@
     "email": "alamir-menin@auroraalimentos.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -13569,6 +13997,7 @@
      {
       "cda": "55.0470.0002-0",
       "armazem": "COOPERATIVA CENTRAL AURORA ALIMENTOS",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 50790.0,
@@ -13611,6 +14040,7 @@
     "email": "maracaju@copasul.coop.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional"
@@ -13639,6 +14069,7 @@
      {
       "cda": "55.1215.0025-7",
       "armazem": "COPASUL COOPERATIVA AGRICOLA SUL MATOGROSSENSE",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 2858.0,
@@ -13655,6 +14086,7 @@
      {
       "cda": "55.1215.0026-5",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 3240.0,
@@ -13671,6 +14103,7 @@
      {
       "cda": "55.1215.0032-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 80290.0,
@@ -13713,6 +14146,7 @@
     "email": "laizedprates@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -13739,6 +14173,7 @@
      {
       "cda": "55.0000.0452-6",
       "armazem": "CORNELIUS PETRUS ELIGIUS HUIJSMANS",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 10821.0,
@@ -13781,6 +14216,7 @@
     "email": "villaninha37@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -13807,6 +14243,7 @@
      {
       "cda": "55.C355.0001-0",
       "armazem": "DANIELA APARECIDA VILLANI CERVI",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1450.0,
@@ -13849,6 +14286,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -13876,6 +14314,7 @@
      {
       "cda": "55.0000.0515-8",
       "armazem": "DANILO KUDIESS E OUTROS",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 5345.0,
@@ -13892,6 +14331,7 @@
      {
       "cda": "55.0000.0528-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 18840.0,
@@ -13934,6 +14374,7 @@
     "email": "marcosfreitas8@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -13960,6 +14401,7 @@
      {
       "cda": "55.C357.0001-0",
       "armazem": "DIRK JOHANNES JANSE",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1404.0,
@@ -14002,6 +14444,7 @@
     "email": "faz.sape@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Silo"
     ],
@@ -14028,6 +14471,7 @@
      {
       "cda": "55.0000.0477-1",
       "armazem": "EDUARDO CORREA RIEDEL",
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1700.0,
@@ -14070,6 +14514,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -14096,6 +14541,7 @@
      {
       "cda": "55.0000.0319-8",
       "armazem": "ELIZEO TISOTT EBERHARDT",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 4552.0,
@@ -14138,6 +14584,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -14164,6 +14611,7 @@
      {
       "cda": "55.0000.0489-5",
       "armazem": "ELVIO RODRIGUES",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 12110.0,
@@ -14206,6 +14654,7 @@
     "email": "gpvalim@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional"
@@ -14234,6 +14683,7 @@
      {
       "cda": "55.0000.0479-8",
       "armazem": "GETULIO PEREIRA VALIN",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3183.0,
@@ -14250,6 +14700,7 @@
      {
       "cda": "55.0000.0480-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 900.0,
@@ -14292,6 +14743,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -14318,6 +14770,7 @@
      {
       "cda": "55.0000.0321-0",
       "armazem": "GIJSBERTUS BEUKHOF",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1940.0,
@@ -14334,6 +14787,7 @@
      {
       "cda": "55.0000.0322-8",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 990.0,
@@ -14376,6 +14830,7 @@
     "email": "antoria.nb@terra.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -14402,6 +14857,7 @@
      {
       "cda": "55.B588.0001-9",
       "armazem": "JAIRO DA SILVA ANTORIA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 509.0,
@@ -14444,6 +14900,7 @@
     "email": "jamesrossato@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -14470,6 +14927,7 @@
      {
       "cda": "55.C372.0001-4",
       "armazem": "JAMES & ODILA ROSSATO",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 4418.0,
@@ -14512,6 +14970,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -14538,6 +14997,7 @@
      {
       "cda": "55.0000.0443-7",
       "armazem": "JOÃO CARLOS TISSOT",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3100.0,
@@ -14580,6 +15040,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -14606,6 +15067,7 @@
      {
       "cda": "55.0000.0444-5",
       "armazem": "JOÃO CARLOS TISSOT",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1540.0,
@@ -14648,6 +15110,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro",
      "Silo"
@@ -14675,6 +15138,7 @@
      {
       "cda": "55.0000.0445-3",
       "armazem": "JOÃO CARLOS TISSOT",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3460.0,
@@ -14691,6 +15155,7 @@
      {
       "cda": "55.0000.0446-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 14930.0,
@@ -14733,6 +15198,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -14759,6 +15225,7 @@
      {
       "cda": "55.B369.0001-0",
       "armazem": "JOAO JOSÉ JALLAD",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3302.0,
@@ -14801,6 +15268,7 @@
     "email": "valdeci@boavistams.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -14827,6 +15295,7 @@
      {
       "cda": "55.0000.0418-6",
       "armazem": "JOHANNA PAULINA W.T.B. CHRISTIANINI",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2411.0,
@@ -14869,6 +15338,7 @@
     "email": "jorgelan@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -14895,6 +15365,7 @@
      {
       "cda": "55.0000.0272-8",
       "armazem": "JORGE LANDERFELDT DA SILVA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1728.0,
@@ -14937,6 +15408,7 @@
     "email": "stragliotto@top.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -14963,6 +15435,7 @@
      {
       "cda": "55.C356.0001-5",
       "armazem": "JOSÉ ANTÔNIO STRAGLIOTTO",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1208.0,
@@ -15005,6 +15478,7 @@
     "email": "gileno.batista@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -15032,6 +15506,7 @@
      {
       "cda": "55.0446.0005-1",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 55700.0,
@@ -15048,6 +15523,7 @@
      {
       "cda": "55.0446.0011-6",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 52240.0,
@@ -15090,6 +15566,7 @@
     "email": "gileno.batista@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -15117,6 +15594,7 @@
      {
       "cda": "55.0446.0020-5",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 55761.0,
@@ -15133,6 +15611,7 @@
      {
       "cda": "55.0446.0021-3",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 4848.0,
@@ -15149,6 +15628,7 @@
      {
       "cda": "55.0446.0023-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 35438.0,
@@ -15191,6 +15671,7 @@
     "email": "gileno.batista@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -15218,6 +15699,7 @@
      {
       "cda": "55.0446.0031-0",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 59010.0,
@@ -15234,6 +15716,7 @@
      {
       "cda": "55.0446.0033-7",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 29020.0,
@@ -15276,6 +15759,7 @@
     "email": "dailsonv@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -15303,6 +15787,7 @@
      {
       "cda": "55.C328.0001-3",
       "armazem": "LEONARDO DE SOUZA SARMENTO",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1585.0,
@@ -15319,6 +15804,7 @@
      {
       "cda": "55.C328.0002-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 4620.0,
@@ -15361,6 +15847,7 @@
     "email": "dailsonv@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional"
@@ -15389,6 +15876,7 @@
      {
       "cda": "55.C328.0003-0",
       "armazem": "LEONARDO DE SOUZA SARMENTO",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1454.0,
@@ -15405,6 +15893,7 @@
      {
       "cda": "55.C328.0004-8",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1537.0,
@@ -15447,6 +15936,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -15473,6 +15963,7 @@
      {
       "cda": "55.C327.0001-9",
       "armazem": "LOURENÇO TENÓRIO CAVALCANTI",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2005.0,
@@ -15515,6 +16006,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -15541,6 +16033,7 @@
      {
       "cda": "55.0000.0475-5",
       "armazem": "LUIS ALBERTO MORAES NOVAES",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2240.0,
@@ -15583,6 +16076,7 @@
     "email": "c.rufino@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -15610,6 +16104,7 @@
      {
       "cda": "55.C284.0001-4",
       "armazem": "M.A.LINO RUFINO",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1027.0,
@@ -15626,6 +16121,7 @@
      {
       "cda": "55.C284.0002-2",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 4509.0,
@@ -15668,6 +16164,7 @@
     "email": "m.matter@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -15695,6 +16192,7 @@
      {
       "cda": "55.B422.0001-7",
       "armazem": "MAX BERNHARD MATTER",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2747.0,
@@ -15711,6 +16209,7 @@
      {
       "cda": "55.B422.0002-5",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2366.0,
@@ -15753,6 +16252,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -15779,6 +16279,7 @@
      {
       "cda": "55.0000.0407-0",
       "armazem": "MAX FABIANI",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2050.0,
@@ -15821,6 +16322,7 @@
     "email": "silas.gaia@cerradinho.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -15847,6 +16349,7 @@
      {
       "cda": "55.6751.0001-9",
       "armazem": "NEOMILLE S.A.",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 214910.0,
@@ -15863,6 +16366,7 @@
      {
       "cda": "55.6751.0002-7",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 25990.0,
@@ -15905,6 +16409,7 @@
     "email": "gerencia1@ompe.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -15932,6 +16437,7 @@
      {
       "cda": "55.F729.0001-4",
       "armazem": "OMPE AGROPECUÁRIA LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 9320.0,
@@ -15948,6 +16454,7 @@
      {
       "cda": "55.F729.0002-2",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 28760.0,
@@ -15964,6 +16471,7 @@
      {
       "cda": "55.F729.0003-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 30610.0,
@@ -16006,6 +16514,7 @@
     "email": "financeiro@grupojaimebasso.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -16032,6 +16541,7 @@
      {
       "cda": "55.G679.0001-1",
       "armazem": "PICO ALTO COMÉRCIO DE CEREAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 41470.0,
@@ -16074,6 +16584,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -16100,6 +16611,7 @@
      {
       "cda": "55.D651.0001-2",
       "armazem": "ROBERTO DE OLIVEIRA SILVA JUNIOR",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 10920.0,
@@ -16142,6 +16654,7 @@
     "email": "sandra.dias@capeva.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -16168,6 +16681,7 @@
      {
       "cda": "55.B350.0001-6",
       "armazem": "ROBERTO LUIZ PEREIRA DE SOUZA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 5279.0,
@@ -16210,6 +16724,7 @@
     "email": "fazenda.salgador@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -16236,6 +16751,7 @@
      {
       "cda": "55.G714.0001-0",
       "armazem": "SALGADOR AGROPECUÁRIA LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 11620.0,
@@ -16278,6 +16794,7 @@
     "email": "precinato.precinato@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -16304,6 +16821,7 @@
      {
       "cda": "55.C354.0001-6",
       "armazem": "SECADOR E COMÉRCIO DE CEREAIS - PRECINATO LTDA.",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 15070.0,
@@ -16346,6 +16864,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -16373,6 +16892,7 @@
      {
       "cda": "55.0000.0473-9",
       "armazem": "TELMO ROVERNO ROOS",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 7170.0,
@@ -16389,6 +16909,7 @@
      {
       "cda": "55.0000.0474-7",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2270.0,
@@ -16431,6 +16952,7 @@
     "email": "edsondiamante@yahoo.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -16457,6 +16979,7 @@
      {
       "cda": "55.C358.0001-4",
       "armazem": "THIJMEN G. BEUKHOF",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1719.0,
@@ -16499,6 +17022,7 @@
     "email": "reinaldo.aureliano@tononbioenergia.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -16525,6 +17049,7 @@
      {
       "cda": "55.D683.0001-2",
       "armazem": "TONON BIOENERGIA S.A.",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 8510.0,
@@ -16567,6 +17092,7 @@
     "email": "olimberger@brturbo.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -16593,6 +17119,7 @@
      {
       "cda": "55.C393.0001-6",
       "armazem": "VALTER ANTÔNIO LIMBERGER E OUTROS",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3499.0,
@@ -16635,6 +17162,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -16661,6 +17189,7 @@
      {
       "cda": "55.0000.0417-8",
       "armazem": "VILMAR ROSSATO",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1813.0,
@@ -16703,6 +17232,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -16730,6 +17260,7 @@
      {
       "cda": "55.0000.0487-9",
       "armazem": "VITÉLIO SARTORI",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 5280.0,
@@ -16746,6 +17277,7 @@
      {
       "cda": "55.0000.0488-7",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1870.0,
@@ -16788,6 +17320,7 @@
     "email": "vijver@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -16814,6 +17347,7 @@
      {
       "cda": "55.C375.0001-8",
       "armazem": "WALTER H.M.VAN DER VIJVER",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1653.0,
@@ -16856,6 +17390,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -16882,6 +17417,7 @@
      {
       "cda": "55.0000.0239-6",
       "armazem": "WERNER EMIL KUDIESS",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3499.0,
@@ -16898,6 +17434,7 @@
      {
       "cda": "55.0000.0318-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2126.0,
@@ -16940,6 +17477,7 @@
     "email": "lmlopes@adecoagro.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -16966,6 +17504,7 @@
      {
       "cda": "55.D682.0002-6",
       "armazem": "ADECOAGRO VALE DO IVINHEMA S/A",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 63230.0,
@@ -17008,6 +17547,7 @@
     "email": "falecom@amidosnavirai.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -17034,6 +17574,7 @@
      {
       "cda": "55.A032.0001-8",
       "armazem": "AMÍDOS NAVIRAÍ INDÚSTRIA E COMÉRCIO LTDA",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 2700.0,
@@ -17076,6 +17617,7 @@
     "email": "fazendanovorumo@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -17102,6 +17644,7 @@
      {
       "cda": "55.B634.0001-5",
       "armazem": "ARMAZENS GERAIS ZL LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 12918.0,
@@ -17144,6 +17687,7 @@
     "email": "navirai@cvale.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Silo"
     ],
@@ -17170,6 +17714,7 @@
      {
       "cda": "55.0386.0014-2",
       "armazem": "C.VALE - COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 25500.0,
@@ -17212,6 +17757,7 @@
     "email": "cverdenav.dou@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -17238,6 +17784,7 @@
      {
       "cda": "55.7431.0003-1",
       "armazem": "CAMPINA VERDE ARMS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 8700.0,
@@ -17280,6 +17827,7 @@
     "email": "copasul@uol.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -17306,6 +17854,7 @@
      {
       "cda": "55.1215.0001-0",
       "armazem": "COPASUL COOPERATIVA AGRICOLA SUL MATOGROSSENSE",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 6592.0,
@@ -17322,6 +17871,7 @@
      {
       "cda": "55.1215.0002-8",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1584.0,
@@ -17338,6 +17888,7 @@
      {
       "cda": "55.1215.0004-4",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 2448.0,
@@ -17354,6 +17905,7 @@
      {
       "cda": "55.1215.0012-5",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 7803.0,
@@ -17396,6 +17948,7 @@
     "email": "copasul-graos@uol.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -17423,6 +17976,7 @@
      {
       "cda": "55.1215.0015-0",
       "armazem": "COPASUL COOPERATIVA AGRICOLA SUL MATOGROSSENSE",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 25250.0,
@@ -17439,6 +17993,7 @@
      {
       "cda": "55.1215.0021-4",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 48460.0,
@@ -17455,6 +18010,7 @@
      {
       "cda": "55.1215.0029-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 40341.0,
@@ -17471,6 +18027,7 @@
      {
       "cda": "55.1215.0031-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 54910.0,
@@ -17513,6 +18070,7 @@
     "email": "diogo@copasul.coop.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -17539,6 +18097,7 @@
      {
       "cda": "55.1215.0036-2",
       "armazem": "COPASUL COOPERATIVA AGRICOLA SUL MATOGROSSENSE",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 2250.0,
@@ -17581,6 +18140,7 @@
     "email": "copasul@copasul.coop.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -17607,6 +18167,7 @@
      {
       "cda": "55.1215.0024-9",
       "armazem": "COPASUL COOPERATIVA AGRICOLA SUL MATOGROSSENSE",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 17850.0,
@@ -17649,6 +18210,7 @@
     "email": "copasul@copasul.coop.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -17675,6 +18237,7 @@
      {
       "cda": "55.1215.0035-4",
       "armazem": "COPASUL COOPERATIVA AGRICOLA SUL MATOGROSSENSE",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 10800.0,
@@ -17717,6 +18280,7 @@
     "email": null,
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -17743,6 +18307,7 @@
      {
       "cda": "55.1215.0039-7",
       "armazem": "COPASUL COOPERATIVA AGRICOLA SUL MATOGROSSENSE",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 44400.0,
@@ -17785,6 +18350,7 @@
     "email": "marcio@grupovima.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -17811,6 +18377,7 @@
      {
       "cda": "55.0000.0396-1",
       "armazem": "JOSÉ TELMO VIERO",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 930.0,
@@ -17853,6 +18420,7 @@
     "email": "adm.novaprata@gmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -17879,6 +18447,7 @@
      {
       "cda": "55.F538.0001-8",
       "armazem": "NOVA PRATA COMERCIO DE GRÃOS E ARMAZÉNS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 6960.0,
@@ -17921,6 +18490,7 @@
     "email": "pilao@f1net.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -17947,6 +18517,7 @@
      {
       "cda": "55.3289.0003-3",
       "armazem": "PILÃO AMIDOS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 993.0,
@@ -17989,6 +18560,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -18015,6 +18587,7 @@
      {
       "cda": "55.D654.0001-6",
       "armazem": "ADMIR GALENDE AMORIM MARTINS",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 8990.0,
@@ -18057,6 +18630,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -18083,6 +18657,7 @@
      {
       "cda": "55.5266.0001-0",
       "armazem": "AGRICOLA CENTRO OESTE LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2154.0,
@@ -18125,6 +18700,7 @@
     "email": "agropacuri@agropacuri.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -18151,6 +18727,7 @@
      {
       "cda": "55.A840.0001-4",
       "armazem": "AGROPACURI LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1929.0,
@@ -18167,6 +18744,7 @@
      {
       "cda": "55.A840.0002-2",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 9980.0,
@@ -18209,6 +18787,7 @@
     "email": "asnorton@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -18235,6 +18814,7 @@
      {
       "cda": "55.7400.0001-0",
       "armazem": "AGROPASTORIL E SEMENTES NORTON LTDA",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 3627.0,
@@ -18277,6 +18857,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional"
@@ -18305,6 +18886,7 @@
      {
       "cda": "55.2394.0001-9",
       "armazem": "AGROPASTORIL JOTABASSO LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 4650.0,
@@ -18321,6 +18903,7 @@
      {
       "cda": "55.2394.0005-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 9516.0,
@@ -18337,6 +18920,7 @@
      {
       "cda": "55.2394.0006-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 10408.0,
@@ -18353,6 +18937,7 @@
      {
       "cda": "55.2394.0007-8",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 6090.0,
@@ -18395,6 +18980,7 @@
     "email": "fazpaqueta@fazendas.paqueta.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional",
@@ -18424,6 +19010,7 @@
      {
       "cda": "55.9607.0007-0",
       "armazem": "AGROPECUARIA PAQUETA LTDA",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1572.0,
@@ -18440,6 +19027,7 @@
      {
       "cda": "55.9607.0008-8",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 900.0,
@@ -18456,6 +19044,7 @@
      {
       "cda": "55.9607.0009-6",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2388.0,
@@ -18472,6 +19061,7 @@
      {
       "cda": "55.9607.0010-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2181.0,
@@ -18488,6 +19078,7 @@
      {
       "cda": "55.9607.0014-2",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 6205.0,
@@ -18530,6 +19121,7 @@
     "email": "alfamaq@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -18556,6 +19148,7 @@
      {
       "cda": "55.0000.0214-0",
       "armazem": "ALFREDO LEMOS ABDALLA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2550.0,
@@ -18598,6 +19191,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Silo"
     ],
@@ -18624,6 +19218,7 @@
      {
       "cda": "55.0000.0389-9",
       "armazem": "ALZIRO POZZI FILHO",
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1930.0,
@@ -18666,6 +19261,7 @@
     "email": "micomuller@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -18692,6 +19288,7 @@
      {
       "cda": "55.A849.0001-5",
       "armazem": "ANTONIO ATANASIO MULLER",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2033.0,
@@ -18734,6 +19331,7 @@
     "email": "aafi2@hotmauil.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -18760,6 +19358,7 @@
      {
       "cda": "55.C389.0004-4",
       "armazem": "ASSOCIAÇÃO DOS AGRICULTORES FAMILIARES DO P.A ITAMARATI II - AAFI",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 31415.0,
@@ -18802,6 +19401,7 @@
     "email": "admceresgraos@gmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -18828,6 +19428,7 @@
      {
       "cda": "55.E029.0001-3",
       "armazem": "CEREAL ARMAZÉNS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 6390.0,
@@ -18870,6 +19471,7 @@
     "email": "deptocontabil@coamo.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -18896,6 +19498,7 @@
      {
       "cda": "55.0430.0018-2",
       "armazem": "COAMO AGROINDUSTRIAL COOPERATIVA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 79760.0,
@@ -18938,6 +19541,7 @@
     "email": "deptocontabil@coamo.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -18965,6 +19569,7 @@
      {
       "cda": "55.0430.0019-0",
       "armazem": "COAMO AGROINDUSTRIAL COOPERATIVA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 20495.0,
@@ -18981,6 +19586,7 @@
      {
       "cda": "55.0430.0035-2",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 61220.0,
@@ -19023,6 +19629,7 @@
     "email": "registrosregulatorios@coamo.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -19049,6 +19656,7 @@
      {
       "cda": "55.0430.0041-7",
       "armazem": "COAMO AGROINDUSTRIAL COOPERATIVA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 36180.0,
@@ -19091,6 +19699,7 @@
     "email": "cooperafi@hotmail.com",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -19117,6 +19726,7 @@
      {
       "cda": "55.G052.0001-6",
       "armazem": "COOPERAFI COOPERATIVA DOS AGRICULTORES FAMILIARES DA ITAMARATI",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 7750.0,
@@ -19159,6 +19769,7 @@
     "email": "juliana.vieira@cooperschutz.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional",
@@ -19188,6 +19799,7 @@
      {
       "cda": "55.G401.0001-4",
       "armazem": "COOPERSCHUTZ COOPERTATIVA AGROINDUSTRIAL DA ITAMARATI MS",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 10430.0,
@@ -19204,6 +19816,7 @@
      {
       "cda": "55.G401.0002-2",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 24260.0,
@@ -19220,6 +19833,7 @@
      {
       "cda": "55.G401.0003-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 27000.0,
@@ -19262,6 +19876,7 @@
     "email": "emilene.correcta@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional",
      "Graneleiro",
@@ -19291,6 +19906,7 @@
      {
       "cda": "55.C349.0005-8",
       "armazem": "CORRECTA INDUSTRIA E COMERCIO LTDA.",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 14237.0,
@@ -19307,6 +19923,7 @@
      {
       "cda": "55.C349.0006-6",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 8700.0,
@@ -19323,6 +19940,7 @@
      {
       "cda": "55.C349.0007-4",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1215.0,
@@ -19339,6 +19957,7 @@
      {
       "cda": "55.C349.0009-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1277.0,
@@ -19381,6 +20000,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Silo"
     ],
@@ -19407,6 +20027,7 @@
      {
       "cda": "55.0000.0471-2",
       "armazem": "DARIO ALBERTO SCHWAMBACH",
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 720.0,
@@ -19449,6 +20070,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -19476,6 +20098,7 @@
      {
       "cda": "55.0000.0276-0",
       "armazem": "EDEMAR ANTONIO STEDILE",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 5635.0,
@@ -19492,6 +20115,7 @@
      {
       "cda": "55.0000.0516-6",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2304.0,
@@ -19534,6 +20158,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -19560,6 +20185,7 @@
      {
       "cda": "55.0000.0162-4",
       "armazem": "EMIDIO ANTONIO SANDRI",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1700.0,
@@ -19602,6 +20228,7 @@
     "email": "fazpholanda@uol.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -19628,6 +20255,7 @@
      {
       "cda": "55.0000.0525-5",
       "armazem": "ERIC JAN ROORDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 8730.0,
@@ -19670,6 +20298,7 @@
     "email": "moreshifazenda@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -19696,6 +20325,7 @@
      {
       "cda": "55.C401.0001-7",
       "armazem": "EUCLIDES MORESCHI JUNIOR",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1180.0,
@@ -19738,6 +20368,7 @@
     "email": "fersoja@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -19765,6 +20396,7 @@
      {
       "cda": "55.9614.0001-0",
       "armazem": "FERSOJA ARMAZÉNS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3470.0,
@@ -19781,6 +20413,7 @@
      {
       "cda": "55.9614.0002-9",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2162.0,
@@ -19823,6 +20456,7 @@
     "email": "argesabr@uol.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional"
@@ -19851,6 +20485,7 @@
      {
       "cda": "55.A490.0001-1",
       "armazem": "FUCHS E GEORGES LTDA",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 3861.0,
@@ -19867,6 +20502,7 @@
      {
       "cda": "55.A490.0002-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 8610.0,
@@ -19909,6 +20545,7 @@
     "email": "gabrielafracaro@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Silo"
     ],
@@ -19935,6 +20572,7 @@
      {
       "cda": "55.C405.0001-5",
       "armazem": "GABRIELA BECHLIN FRACARO",
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 649.0,
@@ -19977,6 +20615,7 @@
     "email": "kramek@agrogb.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -20003,6 +20642,7 @@
      {
       "cda": "55.F281.0001-6",
       "armazem": "GB AGRONEGÓCIOS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3370.0,
@@ -20045,6 +20685,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": "02.997.738/0003-62",
     "tipos": [
      "Graneleiro"
     ],
@@ -20071,6 +20712,7 @@
      {
       "cda": "55.9589.0002-4",
       "armazem": "GENEALL - ARMAZENS GERAIS LTDA",
+      "cnpj_cpf": "02.997.738/0003-62",
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2080.0,
@@ -20113,6 +20755,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": "02.997.738/0003-62",
     "tipos": [
      "Graneleiro"
     ],
@@ -20139,6 +20782,7 @@
      {
       "cda": "55.9589.0003-2",
       "armazem": "GENEALL - ARMAZENS GERAIS LTDA",
+      "cnpj_cpf": "02.997.738/0003-62",
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 6630.0,
@@ -20181,6 +20825,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -20207,6 +20852,7 @@
      {
       "cda": "55.A855.0001-0",
       "armazem": "GILBERTO ALVES DE SOUZA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2611.0,
@@ -20249,6 +20895,7 @@
     "email": "graospora@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -20275,6 +20922,7 @@
      {
       "cda": "55.C391.0001-7",
       "armazem": "GRÃOS PORÃ COMERCIO DE CEREAIS DE LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2732.0,
@@ -20317,6 +20965,7 @@
     "email": "balancapacuri@gmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -20343,6 +20992,7 @@
      {
       "cda": "55.G588.0001-8",
       "armazem": "GUSTAVO CARDOSO PATTI MAIA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 11700.0,
@@ -20385,6 +21035,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -20411,6 +21062,7 @@
      {
       "cda": "55.0000.0393-7",
       "armazem": "IRINEU DARCIO SCHWAMBACH",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2400.0,
@@ -20453,6 +21105,7 @@
     "email": "fiscal@grupofvcereais.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -20479,6 +21132,7 @@
      {
       "cda": "55.E295.0005-9",
       "armazem": "ITAHUM EXPORT COMERCIO DE CEREAIS S.A",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 8930.0,
@@ -20521,6 +21175,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -20548,6 +21203,7 @@
      {
       "cda": "55.0000.0517-4",
       "armazem": "IVECIO BELLO",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1587.0,
@@ -20564,6 +21220,7 @@
      {
       "cda": "55.0000.0518-2",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1863.0,
@@ -20606,6 +21263,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -20632,6 +21290,7 @@
      {
       "cda": "55.C397.0001-4",
       "armazem": "JANDIR FABRIS",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1680.0,
@@ -20674,6 +21333,7 @@
     "email": "asnorton@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -20700,6 +21360,7 @@
      {
       "cda": "55.0000.0390-2",
       "armazem": "JOSE ESTEVES DE FREITAS NETO",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 960.0,
@@ -20742,6 +21403,7 @@
     "email": "gileno.batista@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -20768,6 +21430,7 @@
      {
       "cda": "55.0446.0009-4",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 61380.0,
@@ -20810,6 +21473,7 @@
     "email": "gileno.batista@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -20836,6 +21500,7 @@
      {
       "cda": "55.0446.0018-3",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 16420.0,
@@ -20878,6 +21543,7 @@
     "email": "operacional.sangapuita@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -20904,6 +21570,7 @@
      {
       "cda": "55.0446.0043-4",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 4490.0,
@@ -20946,6 +21613,7 @@
     "email": "operacional.apanorte@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -20972,6 +21640,7 @@
      {
       "cda": "55.0446.0045-0",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 60370.0,
@@ -21014,6 +21683,7 @@
     "email": "operacional.aquidaban@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -21040,6 +21710,7 @@
      {
       "cda": "55.0446.0050-7",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 60250.0,
@@ -21082,6 +21753,7 @@
     "email": "armazem@santavirginia.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -21108,6 +21780,7 @@
      {
       "cda": "55.C215.0001-3",
       "armazem": "LARANGEIRA MENDES S/A",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 25600.0,
@@ -21124,6 +21797,7 @@
      {
       "cda": "55.C215.0002-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 57390.0,
@@ -21166,6 +21840,7 @@
     "email": "leopoldopozzi@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -21192,6 +21867,7 @@
      {
       "cda": "55.0000.0472-0",
       "armazem": "LEOPOLDO POZZI",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1120.0,
@@ -21234,6 +21910,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -21260,6 +21937,7 @@
      {
       "cda": "55.C390.0001-2",
       "armazem": "LUCIVAL PAGNONCELLI",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1573.0,
@@ -21302,6 +21980,7 @@
     "email": "morroaltoag@outlook.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -21328,6 +22007,7 @@
      {
       "cda": "55.D650.0001-8",
       "armazem": "MORRO ALTO ARMAZÉNS GERAIS",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 21300.0,
@@ -21370,6 +22050,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro",
@@ -21398,6 +22079,7 @@
      {
       "cda": "55.9248.0001-9",
       "armazem": "OESTE VERDE ARMS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 8560.0,
@@ -21414,6 +22096,7 @@
      {
       "cda": "55.9248.0002-7",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2230.0,
@@ -21430,6 +22113,7 @@
      {
       "cda": "55.9248.0003-5",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3400.0,
@@ -21446,6 +22130,7 @@
      {
       "cda": "55.9248.0004-3",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1740.0,
@@ -21462,6 +22147,7 @@
      {
       "cda": "55.9248.0005-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2880.0,
@@ -21504,6 +22190,7 @@
     "email": "grupotirloni@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -21530,6 +22217,7 @@
      {
       "cda": "55.B469.0001-3",
       "armazem": "OLAVO TIRLONI",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3158.0,
@@ -21572,6 +22260,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro",
      "Silo"
@@ -21599,6 +22288,7 @@
      {
       "cda": "55.0000.0358-9",
       "armazem": "PAULO ROBERTO SANCHES CERVIERI",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3690.0,
@@ -21615,6 +22305,7 @@
      {
       "cda": "55.0000.0359-7",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1110.0,
@@ -21631,6 +22322,7 @@
      {
       "cda": "55.0000.0360-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 4640.0,
@@ -21673,6 +22365,7 @@
     "email": "fazendarincaoborevi22@gmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -21699,6 +22392,7 @@
      {
       "cda": "55.G589.0001-2",
       "armazem": "POMPILIO CABRAL DE JESUS JUNIOR",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3660.0,
@@ -21741,6 +22435,7 @@
     "email": "anapaula@brasilsul.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Silo"
     ],
@@ -21767,6 +22462,7 @@
      {
       "cda": "55.C407.0001-4",
       "armazem": "RAFAEL PEREIRA GOLDONI",
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1608.0,
@@ -21809,6 +22505,7 @@
     "email": "escritoriocoffreire@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -21835,6 +22532,7 @@
      {
       "cda": "55.G379.0001-3",
       "armazem": "SIRLEI CÁCERES COFFERI",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 16460.0,
@@ -21877,6 +22575,7 @@
     "email": "filial39@sperafico.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -21903,6 +22602,7 @@
      {
       "cda": "55.3268.0027-9",
       "armazem": "SPERAFICO AGROINDUSTRIAL LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 16490.0,
@@ -21945,6 +22645,7 @@
     "email": "mecxil@uol.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -21971,6 +22672,7 @@
      {
       "cda": "55.9605.0001-1",
       "armazem": "TAGY ARMAZÉNS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 25110.0,
@@ -22013,6 +22715,7 @@
     "email": "fazplanalto@yahoo.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional"
@@ -22041,6 +22744,7 @@
      {
       "cda": "55.0000.0386-4",
       "armazem": "VALDEMAR SIMOGINI E OUTRO",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 2250.0,
@@ -22057,6 +22761,7 @@
      {
       "cda": "55.0000.0392-9",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3640.0,
@@ -22099,6 +22804,7 @@
     "email": "adm.fazenda.g.c@gmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -22125,6 +22831,7 @@
      {
       "cda": "55.0000.0234-5",
       "armazem": "VANDIR AGOSTINO CARAMORI",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 5180.0,
@@ -22167,6 +22874,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -22193,6 +22901,7 @@
      {
       "cda": "55.C402.0001-1",
       "armazem": "VILMO NICOLAU MEINERZ",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1366.0,
@@ -22235,6 +22944,7 @@
     "email": "gerencia.rbte@aekcerealista.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -22261,6 +22971,7 @@
      {
       "cda": "55.F597.0002-3",
       "armazem": "A & K COMÉRCIO DE CEREAIS",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 37210.0,
@@ -22303,6 +23014,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Silo"
     ],
@@ -22329,6 +23041,7 @@
      {
       "cda": "55.0000.0215-9",
       "armazem": "AFANIR S. S. BISSA COTTI",
+      "cnpj_cpf": null,
       "tipo": "Silo",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1390.0,
@@ -22371,6 +23084,7 @@
     "email": "alair.ribeiro@agricolapanorama.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional"
@@ -22399,6 +23113,7 @@
      {
       "cda": "55.A930.0002-1",
       "armazem": "AGRÍCOLA PANORAMA COM. E REPRES. LTDA",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1688.0,
@@ -22415,6 +23130,7 @@
      {
       "cda": "55.A930.0003-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 5744.0,
@@ -22457,6 +23173,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional",
      "Graneleiro"
@@ -22485,6 +23202,7 @@
      {
       "cda": "55.0000.0347-3",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1080.0,
@@ -22501,6 +23219,7 @@
      {
       "cda": "55.0000.0350-3",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1320.0,
@@ -22543,6 +23262,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -22569,6 +23289,7 @@
      {
       "cda": "55.A930.0005-6",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 35960.0,
@@ -22611,6 +23332,7 @@
     "email": "boasafra@boasafra.agr.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -22637,6 +23359,7 @@
      {
       "cda": "55.D504.0001-5",
       "armazem": "BOA SAFRA COMÉRCIO DE CEREAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 15190.0,
@@ -22679,6 +23402,7 @@
     "email": "bocchi_armazem@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -22705,6 +23429,7 @@
      {
       "cda": "55.8088.0002-4",
       "armazem": "BOCCHI ARMS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 7636.0,
@@ -22721,6 +23446,7 @@
      {
       "cda": "55.8088.0004-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 5361.0,
@@ -22763,6 +23489,7 @@
     "email": "riobrilhante@cvale.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -22789,6 +23516,7 @@
      {
       "cda": "55.0386.0002-9",
       "armazem": "C.VALE - COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 45470.0,
@@ -22831,6 +23559,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional"
@@ -22859,6 +23588,7 @@
      {
       "cda": "55.9584.0001-3",
       "armazem": "CAIUAS COMERCIO DE CEREAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1620.0,
@@ -22875,6 +23605,7 @@
      {
       "cda": "55.9584.0002-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1422.0,
@@ -22917,6 +23648,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -22943,6 +23675,7 @@
      {
       "cda": "55.0000.0307-4",
       "armazem": "CARLOS JACOB WALLAVER",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3010.0,
@@ -22985,6 +23718,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -23011,6 +23745,7 @@
      {
       "cda": "55.9981.0004-5",
       "armazem": "CELEIRO ARMS GERAIS LTDA (MS)",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 24220.0,
@@ -23053,6 +23788,7 @@
     "email": null,
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -23079,6 +23815,7 @@
      {
       "cda": "55.9588.0001-1",
       "armazem": "CEREALISTA AGRO RIO LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3270.0,
@@ -23095,6 +23832,7 @@
      {
       "cda": "55.9588.0002-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3870.0,
@@ -23137,6 +23875,7 @@
     "email": "pmel@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -23163,6 +23902,7 @@
      {
       "cda": "55.7985.0001-5",
       "armazem": "CEREALISTA PAO E MEL LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3660.0,
@@ -23179,6 +23919,7 @@
      {
       "cda": "55.7985.0002-3",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 6562.0,
@@ -23221,6 +23962,7 @@
     "email": "são.joão@sosrbnet.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional"
@@ -23249,6 +23991,7 @@
      {
       "cda": "55.3828.0001-7",
       "armazem": "CEREALISTA SAO JOAO LTDA - MS",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 6711.0,
@@ -23265,6 +24008,7 @@
      {
       "cda": "55.3828.0002-5",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 2812.0,
@@ -23307,6 +24051,7 @@
     "email": "mshawarski@coamo.com.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -23333,6 +24078,7 @@
      {
       "cda": "55.0430.0040-9",
       "armazem": "COAMO AGROINDUSTRIAL COOPERATIVA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 39570.0,
@@ -23375,6 +24121,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional"
@@ -23403,6 +24150,7 @@
      {
       "cda": "55.0000.0222-1",
       "armazem": "DAIR LUIZ BIGATON",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1380.0,
@@ -23419,6 +24167,7 @@
      {
       "cda": "55.0000.0238-8",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1518.0,
@@ -23461,6 +24210,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional",
@@ -23490,6 +24240,7 @@
      {
       "cda": "55.8604.0001-5",
       "armazem": "EUREKA ARMS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1575.0,
@@ -23506,6 +24257,7 @@
      {
       "cda": "55.8604.0002-3",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 2660.0,
@@ -23522,6 +24274,7 @@
      {
       "cda": "55.8604.0003-1",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 10570.0,
@@ -23564,6 +24317,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -23590,6 +24344,7 @@
      {
       "cda": "55.6860.0002-9",
       "armazem": "GIULIANO CUEL SECAGEM E ARMAZ CEREAIS",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 3375.0,
@@ -23632,6 +24387,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional"
@@ -23660,6 +24416,7 @@
      {
       "cda": "55.5844.0001-0",
       "armazem": "GUACIRA ALIMENTOS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3250.0,
@@ -23676,6 +24433,7 @@
      {
       "cda": "55.5844.0002-8",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 20820.0,
@@ -23692,6 +24450,7 @@
      {
       "cda": "55.5844.0003-6",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 500.0,
@@ -23708,6 +24467,7 @@
      {
       "cda": "55.5844.0004-4",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 950.0,
@@ -23750,6 +24510,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional"
@@ -23778,6 +24539,7 @@
      {
       "cda": "55.5651.0001-4",
       "armazem": "HAMMES COMERCIO DE CEREAIS LTDA - ME",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 4500.0,
@@ -23794,6 +24556,7 @@
      {
       "cda": "55.5651.0002-2",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 4180.0,
@@ -23836,6 +24599,7 @@
     "email": "fiscal@grupofvcereais.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -23862,6 +24626,7 @@
      {
       "cda": "55.E295.0001-6",
       "armazem": "ITAHUM EXPORT COMERCIO DE CEREAIS S.A",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 13330.0,
@@ -23904,6 +24669,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -23931,6 +24697,7 @@
      {
       "cda": "55.9619.0005-6",
       "armazem": "KANADA ARMS GERAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 6900.0,
@@ -23947,6 +24714,7 @@
      {
       "cda": "55.9619.0006-4",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 3960.0,
@@ -23989,6 +24757,7 @@
     "email": "gileno.batista@lar.ind.br",
     "entidade": "Cooperativa",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Graneleiro"
@@ -24016,6 +24785,7 @@
      {
       "cda": "55.0446.0015-9",
       "armazem": "LAR COOPERATIVA AGROINDUSTRIAL",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 13790.0,
@@ -24032,6 +24802,7 @@
      {
       "cda": "55.0446.0016-7",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 19680.0,
@@ -24048,6 +24819,7 @@
      {
       "cda": "55.0446.0040-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 64430.0,
@@ -24064,6 +24836,7 @@
      {
       "cda": "55.0446.0056-6",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 44850.0,
@@ -24106,6 +24879,7 @@
     "email": "fazendamimoso@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Convencional"
     ],
@@ -24132,6 +24906,7 @@
      {
       "cda": "55.0000.0230-2",
       "armazem": "LUDIO MARTINS COELHO E OUTRO",
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 911.0,
@@ -24148,6 +24923,7 @@
      {
       "cda": "55.0000.0231-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1215.0,
@@ -24190,6 +24966,7 @@
     "email": "fazendamimoso@terra.com.br",
     "entidade": "Privada",
     "pessoa": "Pessoa Física",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -24216,6 +24993,7 @@
      {
       "cda": "55.0000.0447-0",
       "armazem": "LUDIO MARTINS COELHO E OUTRO",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 13172.0,
@@ -24258,6 +25036,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -24284,6 +25063,7 @@
      {
       "cda": "55.9594.0005-0",
       "armazem": "SAO LOURENCO ARMAZENS GERAIS LTDA - ME",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 20330.0,
@@ -24326,6 +25106,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional"
@@ -24354,6 +25135,7 @@
      {
       "cda": "55.9595.0001-1",
       "armazem": "SEMENTES GUARUJA LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 21930.0,
@@ -24370,6 +25152,7 @@
      {
       "cda": "55.9595.0002-0",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 3375.0,
@@ -24412,6 +25195,7 @@
     "email": "agro_rio@outlook.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -24438,6 +25222,7 @@
      {
       "cda": "55.E294.0002-0",
       "armazem": "VASCONCELLOS ARMAZÉNS GERAIS",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 6820.0,
@@ -24480,6 +25265,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Graneleiro"
     ],
@@ -24506,6 +25292,7 @@
      {
       "cda": "55.9592.0001-8",
       "armazem": "VINCENZI DEPOSITO DE CEREAIS LTDA",
+      "cnpj_cpf": null,
       "tipo": "Graneleiro",
       "especie": "Granel Sólido",
       "cap_estatica_t": 1650.0,
@@ -24548,6 +25335,7 @@
     "email": "vistaalegreltda@hotmail.com",
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -24574,6 +25362,7 @@
      {
       "cda": "55.C379.0001-6",
       "armazem": "VISTA ALEGRE COMERCIO DE CEREAIS",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 10842.0,
@@ -24616,6 +25405,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos"
     ],
@@ -24642,6 +25432,7 @@
      {
       "cda": "55.G746.0001-0",
       "armazem": "DWG COMERCIAL LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 17740.0,
@@ -24684,6 +25475,7 @@
     "email": null,
     "entidade": "Privada",
     "pessoa": "Pessoa Jurídica",
+    "cnpj_cpf": null,
     "tipos": [
      "Bateria De Silos",
      "Convencional"
@@ -24712,6 +25504,7 @@
      {
       "cda": "55.9155.0001-6",
       "armazem": "RACOES BOCCHI LTDA",
+      "cnpj_cpf": null,
       "tipo": "Bateria De Silos",
       "especie": "Granel Sólido",
       "cap_estatica_t": 4491.0,
@@ -24728,6 +25521,7 @@
      {
       "cda": "55.9155.0002-4",
       "armazem": null,
+      "cnpj_cpf": null,
       "tipo": "Convencional",
       "especie": "Convencional",
       "cap_estatica_t": 1023.0,

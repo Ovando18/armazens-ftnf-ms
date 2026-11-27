@@ -49,7 +49,7 @@ BASE = {"nome": "Base Operacional — Dourados/MS", "lat": -22.2231, "lon": -54.
 MS_BBOX = {"lat_min": -24.10, "lat_max": -17.10, "lon_min": -58.20, "lon_max": -50.90}
 
 COLUNAS = [
-    "UF", "Município", "Nº do CDA", "Armazém", "Tipo de armazém", "Espécie", "Entidade",
+    "UF", "Município", "Nº do CDA", "Armazém", "CNPJ/CPF", "Tipo de armazém", "Espécie", "Entidade",
     "Pessoa", "Capacidade estática (t)", "Capacidade de recepção (t/h)",
     "Capacidade de expedição (t/h)", "Endereço", "E-mail", "Latitude", "Longitude",
     "Distância da sede do município (km)", "Google Maps", "Fiscal responsável",
@@ -85,6 +85,20 @@ def limpa(v):
     if isinstance(v, (pd.Timestamp, datetime)):
         return v.strftime("%Y-%m-%d")
     return v
+
+
+def mascara_doc(v):
+    """LGPD: CNPJ é mantido; CPF (11 dígitos) é mascarado no padrão do Portal da
+    Transparência -> ***.123.456-** (apenas os 6 dígitos centrais visíveis)."""
+    v = limpa(v)
+    if v is None:
+        return None
+    d = "".join(ch for ch in str(v) if ch.isdigit())
+    if len(d) == 11:
+        return f"***.{d[3:6]}.{d[6:9]}-**"
+    if len(d) == 14:
+        return f"{d[:2]}.{d[2:5]}.{d[5:8]}/{d[8:12]}-{d[12:]}"
+    return str(v)
 
 
 def num(v, padrao=0):
@@ -201,6 +215,7 @@ def consolidar(df: pd.DataFrame):
             cdas.append({
                 "cda": limpa(r["Nº do CDA"]),
                 "armazem": limpa(r["Armazém"]),
+                "cnpj_cpf": mascara_doc(r["CNPJ/CPF"]),
                 "tipo": limpa(r["Tipo de armazém"]),
                 "especie": limpa(r["Espécie"]),
                 "cap_estatica_t": num(r["Capacidade estática (t)"]),
@@ -231,6 +246,7 @@ def consolidar(df: pd.DataFrame):
             "email": ", ".join(unicos("E-mail")) or None,
             "entidade": ", ".join(unicos("Entidade")) or None,
             "pessoa": ", ".join(unicos("Pessoa")) or None,
+            "cnpj_cpf": ", ".join(sorted({mascara_doc(v) for v in g["CNPJ/CPF"] if limpa(v)})) or None,
             "tipos": unicos("Tipo de armazém"),
             "especies": unicos("Espécie"),
             "n_cdas": len(cdas),

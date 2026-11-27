@@ -64,6 +64,7 @@ A primeira execução faz cerca de 350 requisições, com pausa de 0,35 s entre 
 * **Deduplicação:** os registros são agrupados por `Endereço.strip().upper()`, gerando 1 ponto por endereço.
 * **Nome principal:** vem da linha com `Armazém` preenchido. Se nenhuma linha tiver, o nome é `Armazém não identificado - <Nº do CDA>` (8 casos).
 * **Consolidação:** cada ponto lista todos os CDAs, com tipo, espécie e capacidades individuais, e traz as capacidades estática, de recepção e de expedição somadas.
+* **CNPJ/CPF (LGPD):** o CNPJ é publicado completo. O CPF de pessoa física é mascarado no padrão do Portal da Transparência (`***.123.456-**`), tanto pelo script (no JSON) quanto na planilha versionada. A planilha com documentos completos não deve ser commitada, porque o repositório é público.
 * **Validação:** coordenadas dentro do retângulo de MS. O script também confere que a soma de CDAs é 467, que a capacidade bate com a planilha e que todo ponto tem rota.
 * **Alertas de qualidade dos dados** (exibidos no painel):
   * `alerta_coordenadas`: CDAs do mesmo endereço com coordenadas a mais de 1 km entre si (9 endereços). O mapa usa a coordenada da linha principal.

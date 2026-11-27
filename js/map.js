@@ -122,6 +122,7 @@ export function htmlDetalhe(p, { rotaIndividual, rotaMunicipio, cor }) {
     <div class="cda">
       <div class="cda__top"><span>${esc(c.cda)}</span><span>${fmt.t(c.cap_estatica_t)}</span></div>
       <small>${esc(c.tipo ?? "–")} · ${esc(c.especie ?? "–")}${c.armazem && c.armazem !== p.nome ? ` · ${esc(c.armazem)}` : ""}</small>
+      ${c.cnpj_cpf && c.cnpj_cpf !== p.cnpj_cpf ? `<small>CNPJ/CPF: ${esc(c.cnpj_cpf)}</small>` : ""}
       <small>Recepção ${fmt.th(c.cap_recepcao_th)} · Expedição ${fmt.th(c.cap_expedicao_th)}</small>
       ${c.dist_ponto_km > 1 ? `<small>⚠ Coordenada própria a ${fmt.km(c.dist_ponto_km)} do ponto: ${fmt.coord(c.lat)}, ${fmt.coord(c.lon)}</small>` : ""}
       ${c.situacao ? `<small>Situação: ${esc(c.situacao)}${c.data_ultima ? ` (${esc(c.data_ultima)})` : ""}</small>` : ""}
@@ -164,6 +165,7 @@ export function htmlDetalhe(p, { rotaIndividual, rotaMunicipio, cor }) {
         <dt>Espécie</dt><dd>${esc(p.especies.join(", ") || "–")}</dd>
         <dt>Entidade</dt><dd>${esc(p.entidade ?? "–")}</dd>
         <dt>Pessoa</dt><dd>${esc(p.pessoa ?? "–")}</dd>
+        <dt>CNPJ/CPF</dt><dd>${p.cnpj_cpf ? esc(p.cnpj_cpf) : '<span class="muted">não informado</span>'}</dd>
         <dt>E-mail</dt><dd>${p.email ? p.email.split(", ").map((e) => `<a href="mailto:${esc(e)}">${esc(e)}</a>`).join("<br>") : "–"}</dd>
         <dt>Dist. da sede</dt><dd>${fmt.km(p.dist_sede_km)}</dd>
         <dt>Situação</dt><dd>${esc(p.situacao ?? "–")}</dd>
